@@ -103,7 +103,7 @@ flowchart LR
   D --> E[Kirim tes]
 ```
 
-**1. Unduh.** Klik **Code > Download ZIP** di atas halaman ini, lalu ekstrak. Taruh foldernya di tempat yang tidak akan dipindah, karena OBS mengambil gambar bingkai dari sana.
+**1. Unduh.** Ambil file ZIP dari [rilis terbaru](https://github.com/reyzaraf/Gryffindor-Overlay-Stream/releases/latest), lalu ekstrak. Taruh foldernya di tempat yang tidak akan dipindah, karena OBS mengambil gambar bingkai dari sana.
 
 **2. Buka `panduan.html`.** Klik dua kali, paling aman pakai Chrome. Halaman ini memandu dari awal sampai selesai, lengkap dengan tombol salin untuk semua kode dan alamat.
 
