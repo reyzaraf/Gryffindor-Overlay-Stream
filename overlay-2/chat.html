@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Live chat YouTube + TikTok · Overlay 2</title>
+<link rel="stylesheet" href="bingkai.css">
+<style>
+  body { box-sizing: border-box; height: 100vh; overflow: hidden; }
+  .bingkai { width: 100%; height: 100%; }
+  #daftar { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; }
+  .baris { flex-shrink: 0; overflow: hidden; padding: 12px 0; border-bottom: 1px solid #c9b98f; font-size: 20px; line-height: 1.4; overflow-wrap: anywhere; animation: tiba 0.3s ease-out both; }
+  .baris:last-child { border-bottom: 0; padding-bottom: 4px; }
+  .pengirim, .teks { display: inline; }
+  .pengirim { font-family: 'IM Fell English SC', Georgia, serif; font-size: 19px; letter-spacing: 1px; color: #6e0f12; }
+  .teks::before { content: ' — '; }
+  .lencana { margin-left: 6px; padding: 0 6px; border: 1px solid #6e0f12; font-size: 13px; vertical-align: 2px; }
+  .lencana.donatur { background: #6e0f12; color: #f3ead6; }
+  .asal { float: right; margin-left: 10px; font-size: 13px; line-height: 28px; color: #5a4a36; }
+  .teks img { height: 1.3em; vertical-align: -0.25em; }
+  .teks .gambar { display: block; height: auto; max-width: 100%; max-height: 120px; margin-top: 4px; }
+  @keyframes tiba { from { opacity: 0; transform: translateY(12px); } }
+  @media (prefers-reduced-motion: reduce) { .baris { animation: none; } }
+</style>
+</head>
+<body>
+<section class="bingkai" aria-label="Live chat">
+  <div class="garis"></div>
+  <div class="kecil"><span>Obrolan Langsung</span><span>Gryffindor</span></div>
+  <div class="judul"><h2>Ruang Rekreasi</h2><p>Kabar dari para penonton</p></div>
+  <div class="garis bawah"></div>
+  <div id="daftar"></div>
+  <div class="garis bawah"></div>
+  <p class="kaki">Pesan diantar oleh burung hantu</p>
+</section>
+<script src="../bersama/chat.js"></script>
+</body>
+</html>

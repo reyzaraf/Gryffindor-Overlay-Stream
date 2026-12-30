@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Gothic&family=Special+Elite&display=swap');
+
+/* Tempel di kolom "Custom CSS" browser source OBS yang membuka pop-out chat YouTube. */
+html, body, yt-live-chat-app, yt-live-chat-renderer, yt-live-chat-item-list-renderer, #contents, #chat, #item-list { background: transparent !important; }
+html, body { overflow: hidden !important; }
+
+yt-live-chat-header-renderer, #panel-pages, yt-live-chat-ticker-renderer, yt-live-chat-banner-manager,
+yt-live-chat-pinned-message-renderer, yt-live-chat-docked-message, yt-live-chat-viewer-engagement-message-renderer,
+yt-live-chat-mode-change-message-renderer, ytd-sponsorships-live-chat-gift-redemption-announcement-renderer,
+yt-live-chat-toast-renderer, yt-live-chat-participant-list-renderer, #show-more, #separator,
+yt-live-chat-text-message-renderer #author-photo, yt-live-chat-text-message-renderer #timestamp,
+yt-live-chat-text-message-renderer #menu, yt-live-chat-text-message-renderer #inline-action-button-container { display: none !important; }
+/* Pesan yang dihapus moderator */
+[is-deleted] { display: none !important; }
+
+/* Tanpa panel: judul di pojok kanan atas, pesan seperti lembar telegram di bawahnya. */
+yt-live-chat-renderer {
+  position: fixed !important;
+  inset: 32px;
+  width: auto !important;
+  height: auto !important;
+  box-sizing: border-box;
+  padding-top: 51px;
+}
+yt-live-chat-renderer::before { content: 'Telegram · Obrolan Langsung'; position: fixed; right: 0; top: 0; padding: 8px 16px 6px; background: #7a1416; border-radius: 3px; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4); font: 22px/1.2 'League Gothic', 'Arial Narrow', sans-serif; letter-spacing: 3px; text-transform: uppercase; color: #f3e9d2; }
+/* Pesan paling atas memudar, tidak terpotong tegas. */
+#item-scroller { overflow: hidden !important; mask-image: linear-gradient(#0000, #000 48px); }
+
+/* Pesan */
+yt-live-chat-text-message-renderer { width: fit-content !important; max-width: 100%; box-sizing: border-box; margin: 0 0 10px auto; padding: 9px 16px 7px !important; background: #f3e9d2 !important; box-shadow: 0 6px 10px -2px rgba(0, 0, 0, 0.4); }
+/* YouTube menyisipkan karakter tak terlihat di antara nama dan pesan; ukuran 0 mencegahnya jadi baris kosong. */
+yt-live-chat-text-message-renderer #content { display: block !important; font-size: 0 !important; line-height: 0 !important; }
+yt-live-chat-text-message-renderer yt-live-chat-author-chip { display: flex !important; margin: 0 0 2px !important; }
+yt-live-chat-text-message-renderer #author-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 21px/1.15 'League Gothic', 'Arial Narrow', sans-serif !important; letter-spacing: 1.5px; color: #7a1416 !important; background: none !important; }
+yt-live-chat-text-message-renderer #message { display: block !important; font: 18px/1.35 'Special Elite', 'Courier New', monospace !important; color: #2b1a0f !important; overflow-wrap: anywhere; }
+yt-live-chat-text-message-renderer[author-type='moderator'] #author-name::after,
+yt-live-chat-text-message-renderer[author-type='owner'] #author-name::after { margin-left: 8px; padding: 1px 7px 0; border: 1px solid #7a1416; font-size: 15px; text-transform: uppercase; }
+yt-live-chat-text-message-renderer[author-type='moderator'] #author-name::after { content: 'Prefek'; }
+yt-live-chat-text-message-renderer[author-type='owner'] #author-name::after { content: 'Kepala Asrama'; }

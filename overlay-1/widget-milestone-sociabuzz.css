@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@1&family=Playfair+Display:wght@800&display=swap');
+/* Milestone SociaBuzz, gaya dengan batang. Ukuran dan posisi source sama dengan bingkai-milestone.html.
+   !important menimpa ukuran yang dihitung ulang oleh halamannya. */
+
+html, body { margin: 0; }
+body { overflow: hidden; }
+#alert-text-wrap { position: absolute; left: 60px; top: 104px; width: 364px !important; height: 116px !important; box-sizing: border-box; padding: 0 !important; border-radius: 0 !important; background: #6e0f12 !important; }
+#alert-text { height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 9px; text-shadow: none; }
+#alert-text > div:not(#progress-view), #alert-text span, #alert-text strong:not(#nominal-p) { display: contents !important; }
+
+#title-p { flex: none; font: italic 400 21px/1.3 'IM Fell English', Georgia, serif; text-align: left; color: #f2e5c3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#nominal-p { flex: none; font: 800 19px/1.25 'Playfair Display', Georgia, serif !important; text-align: left !important; text-wrap: balance; overflow-wrap: anywhere; color: #d4ac55; }
+
+/* Batang. Menipis sendiri kalau nominalnya sampai dua baris. */
+#progress-view { flex: 0 1 32px; min-height: 0; display: flex; }
+#progress-view .center_progress { align-items: stretch; justify-content: flex-start; border-radius: 0; }
+#progress-view .progress { height: auto !important; margin: 0 !important; animation: none; padding: 3px; background: #f2e5c3 !important; border: 2px solid #d4ac55 !important; border-radius: 2px; }
+#progress-bar { border-radius: 0; background: #8f1a1a !important; }

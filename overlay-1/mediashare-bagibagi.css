@@ -1,0 +1,12 @@
+.mediashare { position: relative; width: 760px; height: 241px; margin: 60px auto; padding: 24px 26px; background: #6e0f12; border: 2px solid #d4ac55; border-radius: 4px; box-shadow: inset 0 0 0 6px #6e0f12, inset 0 0 0 7px #d4ac55, 0 12px 32px rgba(0, 0, 0, 0.45); display: flex; align-items: center; gap: 24px; text-align: left; animation: muncul 0.4s ease-out; }
+.mediashare, .mediashare * { box-sizing: border-box; }
+.mediashare p { margin: 0; }
+.mediashare .slot { flex: none; width: 332px; height: 185px; margin: 2px; box-shadow: 0 0 0 2px #d4ac55; background: #120c08; display: flex; align-items: center; justify-content: center; font: 400 18px/1.3 'IM Fell English', Georgia, serif; color: #c9b48a; }
+.mediashare .teks { flex: 1; min-width: 0; height: 189px; padding-bottom: 46px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; }
+.mediashare .judul { font: 400 32px/1 'UnifrakturMaguntia', serif; color: #d4ac55; }
+.mediashare .pesan { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; font: italic 400 21px/1.3 'IM Fell English', Georgia, serif; color: #f2e5c3; }
+.mediashare .pesan:empty { display: none; }
+.mediashare .dari { display: flex; align-items: baseline; gap: 5px; white-space: nowrap; font: 400 18px/1.3 'IM Fell English', Georgia, serif; color: #f2e5c3; }
+.mediashare .nama { min-width: 0; overflow: hidden; text-overflow: ellipsis; font: italic 600 18px/1.3 'Playfair Display', Georgia, serif; color: #d4ac55; }
+.mediashare .nominal { flex: none; font: 800 18px/1.3 'Playfair Display', Georgia, serif; }
+@keyframes muncul { from { opacity: 0; } }

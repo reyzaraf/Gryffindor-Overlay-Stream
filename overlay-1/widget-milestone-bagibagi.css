@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Playfair+Display:wght@800&display=swap');
+/* Milestone BagiBagi. Ukuran dan posisi source sama dengan bingkai-milestone.html.
+   !important menimpa warna dan ukuran dari dashboard BagiBagi. */
+
+html, body { margin: 0; }
+body { overflow: hidden; }
+body > div:has(.progressContainer) { padding: 0; zoom: 1 !important; }
+body > div > div:has(.progressContainer) { position: absolute; left: 60px; top: 104px; width: 364px; height: 116px; padding: 0; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; background: #6e0f12 !important; }
+body > div > div > div:has(.progressContainer) { height: 100%; display: flex; flex-flow: column; justify-content: center; gap: 10px; }
+
+h2 { font: italic 400 21px/1.3 'IM Fell English', Georgia, serif; text-align: left; color: #f2e5c3 !important; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+div:has(> .progressContainer) { margin: 0; border-radius: 0; }
+.progressContainer { box-sizing: border-box; height: 32px !important; padding: 3px; background: #f2e5c3 !important; border: 2px solid #d4ac55; border-radius: 2px; }
+.progressBar { position: static; min-width: 0; max-width: 100%; animation: none; border-radius: 0; background: #8f1a1a !important; }
+
+/* Koin dan nominal di kiri, persen di kanan */
+div:has(> .progressContainer) + div { flex-flow: row-reverse nowrap; align-items: baseline; gap: 12px; white-space: nowrap; }
+div:has(> .progressContainer) + div .flex-col > :nth-child(n+2) { display: none; }
+h1, .flex-col > .font-bold { font: 400 18px/1.3 'IM Fell English', Georgia, serif; color: #f2e5c3 !important; }
+.flex-col > .font-bold { align-items: baseline; white-space: pre; }
+.flex-col > .font-bold > span { font: 800 20px/1.3 'Playfair Display', Georgia, serif; color: #d4ac55 !important; letter-spacing: 0; }
+.flex-col > .font-bold > img { width: 20px; height: 20px; margin: 0 6px 0 0; align-self: center; }

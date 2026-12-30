@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Bingkai top donatur · Overlay 1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;family=IM+Fell+English+SC&amp;family=Playfair+Display:ital,wght@0,600;0,800;1,600&amp;family=UnifrakturMaguntia&amp;display=swap">
+<style>
+  html, body { margin: 0; background: transparent; }
+  body { padding: 32px; font-family: 'IM Fell English', Georgia, serif; color: #f2e5c3; }
+  h2, p { margin: 0; }
+  h2 { font: 400 32px/1 'UnifrakturMaguntia', serif; color: #d4ac55; }
+  .bingkai { box-sizing: border-box; background: #6e0f12; border: 2px solid #d4ac55; border-radius: 4px; box-shadow: inset 0 0 0 6px #6e0f12, inset 0 0 0 7px #d4ac55, 0 12px 32px rgba(0, 0, 0, 0.45); display: flex; }
+  .isi { box-sizing: border-box; background: #f2e5c3; border: 1px solid #b8914a; border-radius: 2px; }
+  .kecil { font-family: 'IM Fell English SC', Georgia, serif; font-size: 17px; letter-spacing: 2px; }
+  .kepala { display: flex; align-items: center; gap: 14px; }
+  .kepala div { display: flex; flex-direction: column; gap: 4px; }
+  .garis { position: relative; flex-shrink: 0; height: 14px; background: linear-gradient(90deg, #d4ac55 calc(50% - 17px), transparent 0 calc(50% + 17px), #d4ac55 0) center / 100% 1px no-repeat; }
+  .garis::after { content: ''; position: absolute; left: calc(50% - 7px); width: 14px; height: 14px; background: #d4ac55; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+  .kaki { text-align: center; font-style: italic; }
+  .bingkai { width: 420px; padding: 28px 26px 26px; flex-direction: column; gap: 18px; }
+  .isi { height: 312px; }
+  .kaki { font-size: 18px; }
+</style>
+</head>
+<body>
+<section class="bingkai" aria-label="Top donatur">
+  <div class="kepala">
+    <svg aria-hidden="true" width="48" height="56" viewBox="0 0 48 56"><path d="M24 2 L45 8 V26 C45 40 35 49 24 54 C13 49 3 40 3 26 V8 Z" fill="#8f1a1a" stroke="#d4ac55" stroke-width="2.5"/><path d="M24 8 L39 12 V26 C39 36 32 43 24 47 C16 43 9 36 9 26 V12 Z" fill="none" stroke="#d4ac55"/><text x="24" y="36" text-anchor="middle" font-family="UnifrakturMaguntia, serif" font-size="24" fill="#d4ac55">G</text></svg>
+    <div><h2>Papan Kehormatan</h2><p class="kecil">Top Donatur · Malam Ini</p></div>
+  </div>
+  <div class="garis"></div>
+  <div class="isi"></div>
+  <p class="kaki">“Keberanian, tekad, dan kesatriaan.”</p>
+</section>
+</body>
+</html>

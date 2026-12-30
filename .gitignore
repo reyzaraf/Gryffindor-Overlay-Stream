@@ -1,0 +1,11 @@
+.DS_Store
+
+# URL dan kunci akun pribadi
+/*.json
+/impor-pribadi/
+/bagibagi/
+/sociabuz/
+
+# Hasil tes dan catatan kerja
+/tests/out/
+/docs/

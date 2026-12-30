@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Bingkai mediashare · Overlay 1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;family=IM+Fell+English+SC&amp;family=Playfair+Display:ital,wght@0,600;0,800;1,600&amp;family=UnifrakturMaguntia&amp;display=swap">
+<style>
+  html, body { margin: 0; background: transparent; }
+  body { padding: 32px; font-family: 'IM Fell English', Georgia, serif; color: #f2e5c3; }
+  h2, p { margin: 0; }
+  h2 { font: 400 32px/1 'UnifrakturMaguntia', serif; color: #d4ac55; }
+  .bingkai { box-sizing: border-box; background: #6e0f12; border: 2px solid #d4ac55; border-radius: 4px; box-shadow: inset 0 0 0 6px #6e0f12, inset 0 0 0 7px #d4ac55, 0 12px 32px rgba(0, 0, 0, 0.45); display: flex; }
+  .isi { box-sizing: border-box; background: #f2e5c3; border: 1px solid #b8914a; border-radius: 2px; }
+  .kecil { font-family: 'IM Fell English SC', Georgia, serif; font-size: 17px; letter-spacing: 2px; }
+  .kepala { display: flex; align-items: center; gap: 14px; }
+  .kepala div { display: flex; flex-direction: column; gap: 4px; }
+  .garis { position: relative; flex-shrink: 0; height: 14px; background: linear-gradient(90deg, #d4ac55 calc(50% - 17px), transparent 0 calc(50% + 17px), #d4ac55 0) center / 100% 1px no-repeat; }
+  .garis::after { content: ''; position: absolute; left: calc(50% - 7px); width: 14px; height: 14px; background: #d4ac55; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+  .kaki { text-align: center; font-style: italic; }
+  .bingkai { width: 760px; padding: 24px 26px; align-items: center; gap: 24px; }
+  .isi { flex-shrink: 0; width: 336px; height: 189px; background: #120c08; border: 2px solid #d4ac55; border-radius: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: #c9b48a; }
+  .isi .kecil { font-size: 15px; }
+  .teks { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 14px; text-align: center; }
+  .kaki { font-size: 21px; line-height: 1.3; }
+</style>
+</head>
+<body>
+<section class="bingkai" aria-label="Mediashare">
+  <div class="isi"><svg aria-hidden="true" width="60" height="60" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="none" stroke="#d4ac55" stroke-width="2"/><path d="M24 18 L42 30 L24 42 Z" fill="#d4ac55"/></svg><span class="kecil">Video dari penonton</span></div>
+  <div class="teks">
+    <h2>Mediashare</h2>
+    <div class="garis"></div>
+    <p class="kaki">Video diantar oleh burung hantu</p>
+  </div>
+</section>
+</body>
+</html>

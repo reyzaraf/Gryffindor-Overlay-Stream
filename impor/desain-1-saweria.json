@@ -1,0 +1,785 @@
+{
+  "name": "Gryffindor Desain 1 Saweria",
+  "AuxAudioDevice1": {
+    "prev_ver": 553648131,
+    "name": "Mic/Aux",
+    "uuid": "23a0418e-109a-4fa7-86cf-9f66ab92f2f3",
+    "id": "coreaudio_input_capture",
+    "versioned_id": "coreaudio_input_capture",
+    "settings": {
+      "device_id": "default"
+    },
+    "mixers": 255,
+    "sync": 0,
+    "flags": 0,
+    "volume": 1,
+    "balance": 0.5,
+    "enabled": true,
+    "muted": false,
+    "push-to-mute": false,
+    "push-to-mute-delay": 0,
+    "push-to-talk": false,
+    "push-to-talk-delay": 0,
+    "hotkeys": {},
+    "deinterlace_mode": 0,
+    "deinterlace_field_order": 0,
+    "monitoring_type": 0,
+    "monitoring_enabled": false,
+    "private_settings": {}
+  },
+  "groups": [],
+  "scene_order": [
+    {
+      "name": "Gryffindor Desain 1"
+    }
+  ],
+  "current_scene": "Gryffindor Desain 1",
+  "current_program_scene": "Gryffindor Desain 1",
+  "canvases": [],
+  "current_transition": "Fade",
+  "transition_duration": 300,
+  "transitions": [],
+  "saved_projectors": [],
+  "quick_transitions": [
+    {
+      "name": "Cut",
+      "duration": 300,
+      "hotkeys": [],
+      "id": 1,
+      "fade_to_black": false
+    },
+    {
+      "name": "Fade",
+      "duration": 300,
+      "hotkeys": [],
+      "id": 2,
+      "fade_to_black": false
+    },
+    {
+      "name": "Fade",
+      "duration": 300,
+      "hotkeys": [],
+      "id": 3,
+      "fade_to_black": true
+    }
+  ],
+  "preview_locked": false,
+  "scaling_enabled": false,
+  "scaling_level": 0,
+  "scaling_off_x": 0,
+  "scaling_off_y": 0,
+  "virtual-camera": {
+    "type2": 3
+  },
+  "modules": {},
+  "version": 2,
+  "sources": [
+    {
+      "prev_ver": 553648131,
+      "name": "Bingkai Milestone",
+      "uuid": "4a732f1a-6ef9-499d-898d-b2e7cfb5e8b1",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 278
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Milestone Saweria",
+      "uuid": "4e32908b-52e6-4994-8105-d64f7c26caae",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 278,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@1&family=Playfair+Display:wght@800&display=swap');\n/* Milestone Saweria. Ukuran dan posisi source sama dengan bingkai-milestone.html. */\n\nhtml, body { margin: 0; background: transparent; }\nbody { overflow: hidden; }\n#__next { font-size: 0; }\n#__next > div { position: absolute; left: 60px; top: 104px; box-sizing: border-box; width: 364px; height: 116px; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: #6e0f12 !important; display: flex; flex-direction: column; justify-content: center; gap: 12px; }\n\n#__next h3 { margin: 0; background: none; font: italic 400 21px/1.3 'IM Fell English', Georgia, serif; text-align: left; color: #f2e5c3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }\n#__next h3:last-child { font: 800 20px/1.3 'Playfair Display', Georgia, serif; color: #d4ac55; }\n\n#__next > div > div { box-sizing: border-box; width: 100%; height: 32px; margin: 0; padding: 3px; background: #f2e5c3; border: 2px solid #d4ac55; border-radius: 2px; }\n#__next [role=progressbar] { height: 100%; max-width: 100%; border-radius: 0; background: #8f1a1a; animation: none; }\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Bingkai Top donatur",
+      "uuid": "c590e0cf-bf94-48a3-8aae-25ec881720d8",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 582
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Top donatur Saweria",
+      "uuid": "1ae1e11a-2f30-40c0-8a6b-c395daff363d",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 582,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Playfair+Display:wght@600;800&display=swap');\n/* Leaderboard Saweria. Ukuran dan posisi source sama dengan bingkai-top-donatur.html. */\n\nhtml, body { margin: 0; background: transparent; }\nbody { overflow: hidden; }\n#__next { font-size: 0; }\n#__next h3, #__next p:first-child, #__next .chakra-stack > div + div, #__next > div > div:nth-of-type(n+6) { display: none; }\n\n#__next > div { position: absolute; left: 60px; top: 169px; box-sizing: border-box; width: 364px; height: 312px; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: #6e0f12 !important; color: #2b1a0f !important; font: 400 22px/1.3 'IM Fell English', Georgia, serif !important; text-align: left; display: flex; flex-direction: column; gap: 10px; }\n#__next > div:not(:has(> div)) { font-size: 0 !important; }\n#__next > div:not(:has(> div))::after { content: 'Belum ada donatur'; margin: auto; font-size: 22px; font-style: italic; color: #f2e5c3; }\n\n/* Baris */\n#__next > div > div { box-sizing: border-box; flex: none; height: 52px; padding: 0 14px; background: #f2e5c3 !important; border: 1px solid #b8914a; border-radius: 2px; color: inherit !important; display: flex; align-items: center; gap: 14px; counter-increment: no; }\n#__next > div > div::before { content: counter(no, upper-roman); flex: none; width: 40px; text-align: center; font: 600 22px/40px 'Playfair Display', Georgia, serif; color: #6e0f12; }\n#__next > div > h3 + div { height: 64px; background: #f5dc9c !important; border: 2px solid #d4ac55; font-size: 23px; }\n#__next > div > h3 + div::before { height: 40px; background: #6e0f12; border-radius: 50%; font-size: 20px; color: #d4ac55; }\n\n/* Nama, lalu nominal */\n#__next > div > div * { margin: 0; min-width: 0; font: inherit; text-align: inherit; color: inherit; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }\n#__next > div > div > * { flex: 1; }\n#__next .chakra-stack > div { display: block; }\n#__next > div > div > .chakra-stack:first-child + p { flex: none; font: 600 18px/1.3 'Playfair Display', Georgia, serif; }\n#__next > div > h3 + div > .chakra-stack:first-child + p { font-weight: 800; font-size: 19px; color: #5a0d0f; }\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Chat YouTube + TikTok",
+      "uuid": "b30f3f14-9817-4849-8f4f-c2df9a64c041",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 524,
+        "height": 1048
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Chat YouTube",
+      "uuid": "520d858e-4fe0-446a-897e-02d25ae6ba5e",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 524,
+        "height": 1048,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=UnifrakturMaguntia&display=swap');\n\n/* Tempel di kolom \"Custom CSS\" browser source OBS yang membuka pop-out chat YouTube. */\nhtml, body, yt-live-chat-app, yt-live-chat-renderer, yt-live-chat-item-list-renderer, #contents, #chat, #item-list { background: transparent !important; }\nhtml, body { overflow: hidden !important; }\n\nyt-live-chat-header-renderer, #panel-pages, yt-live-chat-ticker-renderer, yt-live-chat-banner-manager,\nyt-live-chat-pinned-message-renderer, yt-live-chat-docked-message, yt-live-chat-viewer-engagement-message-renderer,\nyt-live-chat-mode-change-message-renderer, ytd-sponsorships-live-chat-gift-redemption-announcement-renderer,\nyt-live-chat-toast-renderer, yt-live-chat-participant-list-renderer, #show-more, #separator,\nyt-live-chat-text-message-renderer #author-photo, yt-live-chat-text-message-renderer #timestamp,\nyt-live-chat-text-message-renderer #menu, yt-live-chat-text-message-renderer #inline-action-button-container { display: none !important; }\n/* Pesan yang dihapus moderator */\n[is-deleted] { display: none !important; }\n\n/* Panel */\nyt-live-chat-renderer {\n  position: fixed !important;\n  inset: 32px;\n  width: auto !important;\n  height: auto !important;\n  box-sizing: border-box;\n  padding: 130px 24px 62px;\n  background: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='56' viewBox='0 0 48 56'%3E%3Cpath d='M24 2L45 8V26C45 40 35 49 24 54C13 49 3 40 3 26V8Z' fill='%238f1a1a' stroke='%23d4ac55' stroke-width='2.5'/%3E%3Cpath d='M24 8L39 12V26C39 36 32 43 24 47C16 43 9 36 9 26V12Z' fill='none' stroke='%23d4ac55'/%3E%3Ctext x='24' y='36' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='22' fill='%23d4ac55'%3EG%3C/text%3E%3C/svg%3E\") 24px 28px no-repeat,\n    url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14'%3E%3Cpath d='M7 0L14 7L7 14L0 7Z' fill='%23d4ac55'/%3E%3C/svg%3E\") center 100px no-repeat,\n    linear-gradient(90deg, #d4ac55 calc(50% - 17px), transparent 0 calc(50% + 17px), #d4ac55 0) center 107px / calc(100% - 48px) 1px no-repeat,\n    #6e0f12 !important;\n  border: 2px solid #d4ac55;\n  border-radius: 4px;\n  box-shadow: inset 0 0 0 6px #6e0f12, inset 0 0 0 7px #d4ac55, 0 12px 32px rgba(0, 0, 0, 0.45);\n}\nyt-live-chat-renderer::before {\n  content: 'Ruang Rekreasi';\n  position: absolute;\n  left: 86px;\n  top: 28px;\n  font: 400 32px/1 'UnifrakturMaguntia', serif;\n  color: #d4ac55;\n}\nyt-live-chat-renderer::after {\n  content: 'Pesan diantar oleh burung hantu';\n  position: absolute;\n  left: 0;\n  right: 0;\n  bottom: 24px;\n  text-align: center;\n  font: italic 17px/1.3 'IM Fell English', Georgia, serif;\n  color: #f2e5c3;\n}\n#item-list {\n  box-sizing: border-box;\n  padding: 14px 16px 14px 22px;\n  background: #f2e5c3 !important;\n  border: 1px solid #b8914a;\n  box-shadow: inset 0 0 0 5px #f2e5c3, inset 0 0 0 6px #b8914a;\n}\n#item-list::before {\n  content: 'Obrolan Langsung';\n  position: fixed; /* dihitung dari tepi panel, bukan layar */\n  left: 86px;\n  top: 64px;\n  font: 17px/1.2 'IM Fell English SC', Georgia, serif;\n  letter-spacing: 2px;\n  color: #f2e5c3;\n}\n#item-scroller { overflow: hidden !important; }\n\n/* Pesan */\nyt-live-chat-text-message-renderer { padding: 12px 0 !important; border-bottom: 1px dotted #a8834a; background: transparent !important; }\n/* YouTube menyisipkan karakter tak terlihat di antara nama dan pesan; ukuran 0 mencegahnya jadi baris kosong. */\nyt-live-chat-text-message-renderer #content { display: block !important; font-size: 0 !important; line-height: 0 !important; }\nyt-live-chat-text-message-renderer yt-live-chat-author-chip { display: flex !important; margin: 0 !important; }\nyt-live-chat-text-message-renderer #author-name {\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  font: 19px/1.35 'IM Fell English SC', Georgia, serif !important;\n  letter-spacing: 1px;\n  color: #7a1416 !important;\n  background: none !important;\n}\nyt-live-chat-text-message-renderer #message {\n  display: block !important;\n  font: 21px/1.3 'IM Fell English', Georgia, serif !important;\n  color: #2b1a0f !important;\n  overflow-wrap: anywhere;\n}\nyt-live-chat-text-message-renderer[author-type='moderator'] #author-name::after,\nyt-live-chat-text-message-renderer[author-type='owner'] #author-name::after { margin-left: 8px; padding: 1px 8px; border: 1px solid #7a1416; border-radius: 2px; font-size: 13px; }\nyt-live-chat-text-message-renderer[author-type='moderator'] #author-name::after { content: 'Prefek'; }\nyt-live-chat-text-message-renderer[author-type='owner'] #author-name::after { content: 'Kepala Asrama'; }\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Mediashare Saweria",
+      "uuid": "004f1a26-0df0-45fb-8fac-5f6e864bde51",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 824,
+        "height": 305,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Playfair+Display:ital,wght@0,800;1,600&family=UnifrakturMaguntia&display=swap');\n/* Media Share Saweria. Bingkainya ikut digambar di sini, jadi hilang saat tidak ada video. */\n\nhtml { overflow: visible !important; }\nhtml, body { margin: 0; background: transparent; }\nbody { overflow: hidden; }\n\n/* Bingkai: hanya ada selama media diputar. */\nbody:has(.chakra-aspect-ratio, [role=progressbar])::before { content: ''; position: fixed; box-sizing: border-box; left: 32px; top: 32px; width: 760px; height: 241px; background: #6e0f12; border: 2px solid #d4ac55; border-radius: 4px; box-shadow: inset 0 0 0 6px #6e0f12, inset 0 0 0 7px #d4ac55, 0 12px 32px rgba(0, 0, 0, 0.45); }\n\n/* Semua disembunyikan dulu, lalu bagian yang dikenal ditampilkan satu per satu. */\n#__next > div { visibility: hidden; font-size: 0; }\n#__next > div, #__next > div > div, #__next div:has(.chakra-aspect-ratio) { position: static; transform: none !important; will-change: auto; }\n\n/* Video, atau gambar pada tebak gambar */\n#__next .chakra-aspect-ratio, #__next > div > :not(.chakra-stack) > div > :nth-last-child(4) { box-shadow: 0 0 0 2px #d4ac55; position: fixed; left: 62px; top: 60px; width: 332px; height: 185px; margin: 0; padding: 0; border: 0; border-radius: 0; background: #120c08; color: #f2e5c3; font: 400 17px/1.4 'IM Fell English', Georgia, serif; overflow: hidden; visibility: visible; }\n#__next .chakra-aspect-ratio::before { display: none; }\n#__next > div > :not(.chakra-stack) > div > :nth-last-child(4) > div { color: #2b1a0f; }\n/* Pemberitahuan sensor dari Saweria */\n#__next .chakra-aspect-ratio div:has(p) { background: none !important; border: 0; box-shadow: none; color: inherit !important; }\n#__next .chakra-aspect-ratio :is(h1, h2, h3, p) { font: inherit; color: inherit; text-align: center; }\n#__next .chakra-aspect-ratio span { display: none !important; }\n#__next video { object-fit: contain !important; }\n\n/* Sisa waktu */\n#__next .chakra-aspect-ratio + div, #__next > div > :not(.chakra-stack) > div > :nth-last-child(3) { position: fixed; z-index: 1; left: 420px; top: 217px; box-sizing: border-box; width: 344px; height: 16px; margin: 0; padding: 2px; background: #f2e5c3; border: 1px solid #d4ac55; border-radius: 2px; visibility: visible; }\n#__next [role=progressbar] { height: 100%; max-width: 100%; border-radius: 0; background: #8f1a1a; animation: none; }\n\n/* Judul, pesan, dan pengirim. */\n#__next > div > .chakra-stack > :last-child, #__next > div > :not(.chakra-stack) > div {\n  position: fixed; left: 420px; top: 58px; box-sizing: border-box; width: 344px; max-width: none; height: 189px; margin: 0; padding: 0 0 46px; border: 0; border-radius: 0; box-shadow: none; visibility: visible;\n  background: #6e0f12 !important; color: #f2e5c3 !important; font: 400 18px/1.3 'IM Fell English', Georgia, serif !important; text-align: left;\n  display: flex; flex-direction: column; justify-content: flex-end; gap: 8px;\n\n  &::before { content: 'Mediashare'; font: 400 32px/1 'UnifrakturMaguntia', serif; color: #d4ac55; }\n\n  /* Kalimat bawaan Saweria disembunyikan, sisa pesan, nama, dan nominal. */\n  & > :last-child { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 0; margin: 0; padding: 0; font: inherit; font-size: 0; }\n  & > :last-child > * { display: none !important; }\n  & > :last-child > p:not([style], :empty):last-child { order: -1; flex: 0 0 100%; display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; font: italic 400 21px/1.3 'IM Fell English', Georgia, serif; }\n  & > :last-child > [style]:first-child { display: block !important; max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: italic 600 18px/1.3 'Playfair Display', Georgia, serif; color: #d4ac55 !important; }\n  & > :last-child > [style]:first-child::before { content: 'dari '; font: 400 18px/1.3 'IM Fell English', Georgia, serif; color: #f2e5c3; }\n  & .chakra-stack > div { display: inline; }\n  & .chakra-stack > div + div { display: none; }\n  & > :last-child > p[style]:not(:first-child) { display: block !important; font: 800 18px/1.3 'Playfair Display', Georgia, serif; color: #f2e5c3 !important; }\n  & > :last-child > p[style]:not(:first-child)::before { content: ' · '; white-space: pre; font-weight: 400; }\n}\n\n#__next > div > .chakra-stack > :last-child > :not(:last-child), #__next > div > :not(.chakra-stack) > div > :nth-last-child(n+6) { display: none; }\n\n/* Tebak gambar: pesan satu baris, lalu petunjuk atau jawabannya */\n#__next > div > :not(.chakra-stack) > div {\n  & > :nth-last-child(5), & > :nth-last-child(2) { margin: 0; padding: 0; background: none; border: 0; }\n  & > :nth-last-child(5) { flex: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; font: italic 400 21px/1.3 'IM Fell English', Georgia, serif; }\n  & > :nth-last-child(2) { justify-content: flex-start; gap: 8px; }\n  & > :nth-last-child(2) > * { display: none; }\n  & > :nth-last-child(2) > p { display: block; font: 800 18px/1.3 'Playfair Display', Georgia, serif; color: #d4ac55; }\n}\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Alert Saweria",
+      "uuid": "d32fce23-de5c-4b19-8e09-302d88bf9fc1",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 900,
+        "height": 760
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Gryffindor Desain 1",
+      "uuid": "a90563ba-340f-481d-84bd-08d974d5535c",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 8,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Bingkai Milestone",
+            "source_uuid": "4a732f1a-6ef9-499d-898d-b2e7cfb5e8b1",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "pos": {
+              "x": 16,
+              "y": 786
+            },
+            "pos_rel": {
+              "x": -1.7481481481481482,
+              "y": 0.45555555555555555
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Milestone Saweria",
+            "source_uuid": "4e32908b-52e6-4994-8105-d64f7c26caae",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "pos": {
+              "x": 16,
+              "y": 786
+            },
+            "pos_rel": {
+              "x": -1.7481481481481482,
+              "y": 0.45555555555555555
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Bingkai Top donatur",
+            "source_uuid": "c590e0cf-bf94-48a3-8aae-25ec881720d8",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "pos": {
+              "x": 16,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": -1.7481481481481482,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Top donatur Saweria",
+            "source_uuid": "1ae1e11a-2f30-40c0-8a6b-c395daff363d",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 4,
+            "group_item_backup": false,
+            "pos": {
+              "x": 16,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": -1.7481481481481482,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Chat YouTube + TikTok",
+            "source_uuid": "b30f3f14-9817-4849-8f4f-c2df9a64c041",
+            "visible": false,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 5,
+            "group_item_backup": false,
+            "pos": {
+              "x": 1380,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": 0.7777777777777778,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Chat YouTube",
+            "source_uuid": "520d858e-4fe0-446a-897e-02d25ae6ba5e",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 6,
+            "group_item_backup": false,
+            "pos": {
+              "x": 1380,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": 0.7777777777777778,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Mediashare Saweria",
+            "source_uuid": "004f1a26-0df0-45fb-8fac-5f6e864bde51",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 7,
+            "group_item_backup": false,
+            "pos": {
+              "x": 548,
+              "y": 759
+            },
+            "pos_rel": {
+              "x": -0.762962962962963,
+              "y": 0.40555555555555556
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Alert Saweria",
+            "source_uuid": "d32fce23-de5c-4b19-8e09-302d88bf9fc1",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 8,
+            "group_item_backup": false,
+            "pos": {
+              "x": 510,
+              "y": 4
+            },
+            "pos_rel": {
+              "x": -0.8333333333333334,
+              "y": -0.9925925925925926
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    }
+  ]
+}

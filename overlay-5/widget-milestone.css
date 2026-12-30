@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+/* Milestone Saweria. Ukuran dan posisi source sama dengan bingkai-milestone.html. */
+
+html, body { margin: 0; background: transparent; }
+body { overflow: hidden; }
+#__next { font-size: 0; }
+#__next > div { position: absolute; left: 58px; top: 88px; box-sizing: border-box; width: 348px; height: 112px; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: #7a1416 !important; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+
+#__next h3 { margin: 0; background: none; font: 400 26px/1.3 'Alfa Slab One', Georgia, serif; text-align: left; color: #f3e9d2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#__next h3:last-child { font-size: 17px; }
+
+#__next > div > div { box-sizing: border-box; width: 340px; height: 26px; margin: 0; padding: 0; background: radial-gradient(circle at 13px 13px, #0000 11px, #f3e9d2 11.5px 12.5px, #0000 13px) 0 0 / 34px 26px; border: 0; border-radius: 0; }
+#__next [role=progressbar] { height: 100%; max-width: 100%; border-radius: 0; background: radial-gradient(circle at 13px 13px, #f3e9d2 12.5px, #0000 13px) 0 0 / 34px 26px; animation: none; }

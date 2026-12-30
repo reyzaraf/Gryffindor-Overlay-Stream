@@ -1,0 +1,13 @@
+.mediashare { position: relative; width: 776px; height: 242px; margin: 60px auto; padding: 22px 24px 22px 22px; background: radial-gradient(circle at 397px 0, #0000 12px, #7a1416 12.5px) top / 100% 50% no-repeat, radial-gradient(circle at 397px 100%, #0000 12px, #7a1416 12.5px) bottom / 100% 50% no-repeat; border-radius: 6px; filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.45)); display: flex; align-items: center; gap: 48px; text-align: left; animation: muncul 0.4s ease-out; }
+.mediashare, .mediashare * { box-sizing: border-box; }
+.mediashare p { margin: 0; }
+.mediashare .slot { flex: none; width: 352px; height: 198px; margin: 0; box-shadow: 0 0 0 2px #f3e9d2; background: #1b1511; display: flex; align-items: center; justify-content: center; font: 400 16px/1.3 'Special Elite', 'Courier New', monospace; color: #f3e9d2; }
+.mediashare .teks { flex: 1; min-width: 0; height: 198px; padding-bottom: 60px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; }
+.mediashare .judul { font: 400 20px/1.2 'League Gothic', 'Arial Narrow', sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #d4ac55; }
+.mediashare .pesan { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; font: 400 22px/1.2 'Alfa Slab One', Georgia, serif; color: #f3e9d2; }
+.mediashare .pesan:empty { display: none; }
+.mediashare .dari { display: flex; align-items: baseline; gap: 5px; white-space: nowrap; font: 400 16px/1.3 'Special Elite', 'Courier New', monospace; color: #f3e9d2; }
+.mediashare .nama { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.mediashare .nominal { flex: none; }
+.mediashare::after { content: ''; position: absolute; left: 396px; top: 14px; width: 0; height: 214px; border-left: 2px dashed #f3e9d2; }
+@keyframes muncul { from { opacity: 0; } }

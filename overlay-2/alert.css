@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@1,700&family=UnifrakturMaguntia&display=swap');
+
+.alert {
+  width: 760px; margin: 48px auto; padding: 18px 28px 24px; background: #f3ead6; border: 1px solid #2b1a0f; box-shadow: 0 18px 48px rgba(0,0,0,0.55);
+  display: flex; flex-direction: column; gap: 12px; text-align: center;
+  font-family: 'Old Standard TT', serif; font-size: 22px; line-height: 28px; color: #2b1a0f; animation: masuk 0.6s ease-out both;
+}
+.alert, .alert * { box-sizing: border-box; }
+.alert > * { margin: 0; }
+.alert .kop { display: flex; justify-content: space-between; align-items: center; font-family: 'IM Fell English SC', serif; font-size: 14px; letter-spacing: 2px; text-align: left; color: #5a4a36; }
+.kop span { width: 190px; }
+.alert .edisi { text-align: right; }
+.kop b { font-family: 'UnifrakturMaguntia', serif; font-size: 40px; font-weight: 400; line-height: 40px; letter-spacing: 0; white-space: nowrap; color: #2b1a0f; }
+.alert .garis { height: 6px; border-top: 3px solid #2b1a0f; border-bottom: 1px solid #2b1a0f; }
+.alert .kabar { font-size: 19px; color: #6e0f12; }
+.alert .judul { font-size: 56px; font-weight: 700; line-height: 56px; letter-spacing: 1px; text-transform: uppercase; }
+.alert .hiasan { display: flex; align-items: center; justify-content: center; gap: 12px; height: 12px; }
+.hiasan span { width: 120px; height: 1px; background: #2b1a0f; }
+.hiasan b { width: 9px; height: 9px; border: 1px solid #2b1a0f; background: #d4ac55; transform: rotate(45deg); }
+
+.alert .data { display: flex; align-items: center; justify-content: space-between; padding: 4px 0; text-align: left; }
+.alert .perisai { position: relative; width: 76px; height: 88px; }
+.perisai b { position: absolute; left: 0; top: 0; width: 76px; height: 88px; background: #2b1a0f; clip-path: polygon(50% 2%,96% 12%,96% 46%,92% 64%,82% 79%,68% 90%,50% 98%,32% 90%,18% 79%,8% 64%,4% 46%,4% 12%); }
+.perisai .p2 { background: #6e0f12; transform: scale(0.91); }
+.perisai .p3 { background: #d4ac55; transform: scale(0.71); }
+.perisai .p4 { background: #6e0f12; transform: scale(0.67); }
+.perisai i { position: absolute; left: 0; top: 22px; width: 76px; text-align: center; font-family: 'Playfair Display', serif; font-size: 35px; font-weight: 700; line-height: 40px; color: #d4ac55; }
+
+.alert .teks { width: 428px; }
+.alert .nama { display: block; margin-bottom: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; line-height: 50px; color: #6e0f12; }
+.alert .nominal { font-size: 30px; font-weight: 700; white-space: nowrap; }
+.alert .poin { width: 150px; padding: 10px 12px; background: #6e0f12; border: 1px solid #2b1a0f; box-shadow: inset 0 0 0 3px #6e0f12, inset 0 0 0 4px #d4ac55; text-align: center; }
+.alert .angka { display: block; font-size: 34px; font-weight: 700; line-height: 38px; white-space: nowrap; color: #f3ead6; }
+.alert .label { display: block; font-family: 'IM Fell English SC', serif; font-size: 14px; letter-spacing: 1px; line-height: 18px; color: #d4ac55; }
+.alert .media { max-width: 100%; max-height: 130px; margin: 0 auto; border: 1px solid #2b1a0f; }
+.alert .pesan { font-style: italic; max-height: 124px; overflow: hidden; border-top: 14px solid #f3ead6; border-bottom: 14px solid #f3ead6; box-shadow: 0 1px 0 #2b1a0f, 0 -1px 0 #2b1a0f; font-size: 24px; line-height: 32px; overflow-wrap: anywhere; }
+
+@keyframes masuk { from { opacity: 0; transform: translateY(-40px) scale(0.96); } }
+
+.alert .media[src=''] { display: none; }
+.alert .pesan { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+.alert .pesan:empty { display: none; }
+blockquote.pesan::before { content: '\201C'; }
+blockquote.pesan::after { content: '\201D'; }

@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=League+Gothic&family=Special+Elite&display=swap');
+
+.alert {
+  width: 800px;
+  margin: 48px auto;
+  text-align: left;
+  font-family: 'Special Elite', monospace;
+  font-size: 20px;
+  line-height: 24px;
+  color: #f3e9d2;
+  filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.5));
+  animation: masuk 0.6s ease-out both;
+}
+.alert, .alert * { box-sizing: border-box; }
+.alert .karcis {
+  display: flex;
+  align-items: stretch;
+  background: #7a1416;
+  border-radius: 6px;
+  mask-image: radial-gradient(circle at 611px 0, transparent 12px, #000 12.5px), radial-gradient(circle at 611px 100%, transparent 12px, #000 12.5px);
+  mask-composite: intersect;
+}
+.alert .teks { width: 610px; padding: 26px 32px; }
+.alert .teks > * { margin: 0; }
+.alert .kecil { font-family: 'League Gothic', sans-serif; font-size: 20px; font-weight: 400; letter-spacing: 3px; line-height: 24px; text-transform: uppercase; color: #d4ac55; }
+.alert .kabar { font-size: 22px; line-height: 26px; }
+.alert .judul { margin: 8px 0 0; font-family: 'Alfa Slab One', serif; font-size: 60px; font-weight: 400; line-height: 60px; white-space: nowrap; }
+.alert .garis { height: 1px; margin: 12px 0; background: #d4ac55; }
+.alert .nama { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: 'Alfa Slab One', serif; font-size: 32px; line-height: 40px; color: #d4ac55; }
+.alert .nominal { font-family: 'Alfa Slab One', serif; font-size: 30px; line-height: 40px; white-space: nowrap; }
+.alert .media { display: block; max-width: 100%; max-height: 130px; margin: 10px 0 0; border: 2px solid #f3e9d2; }
+.alert .pesan { display: block; max-width: 546px; max-height: 92px; overflow: hidden; margin: 14px 0 0; padding: 0 6px; border: 10px solid #f3e9d2; border-bottom: 7px solid #f3e9d2; background: #f3e9d2; color: #2b1a0f; font-size: 18px; line-height: 25px; overflow-wrap: anywhere; }
+
+.alert .poin { width: 190px; margin: 14px 0; padding: 0 14px; border-left: 2px dashed #f3e9d2; display: flex; flex-direction: column; justify-content: center; gap: 4px; text-align: center; }
+.alert .angka { font-family: 'Alfa Slab One', serif; font-size: 60px; font-weight: 400; line-height: 64px; white-space: nowrap; }
+.alert .untuk { letter-spacing: 1px; color: #f3e9d2; }
+
+@keyframes masuk { from { opacity: 0; transform: translateY(-40px) scale(0.96); } }
+
+.alert .media[src=''] { display: none; }
+.alert .pesan { display: -webkit-box; width: fit-content; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+.alert .pesan:empty { display: none; }
+blockquote.pesan::before { content: '\201C'; }
+blockquote.pesan::after { content: '\201D'; }

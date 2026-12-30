@@ -1,0 +1,20 @@
+/* Tempel di Custom CSS source alert BagiBagi di OBS. Alert biasa tidak berubah.
+   Kode dari dashboard ada di kotak terkunci, jadi video dan bar waktunya digeser ke bingkai dari sini. */
+
+body { margin: 0; background: transparent; overflow: hidden; }
+body > div:has(iframe[title=custom-alert-preview]) { padding-left: 0; padding-right: 0; }
+.cursor-pointer > [data-slot=alert] { display: none; }
+div:has(> iframe[title=custom-alert-preview]) { position: relative; }
+
+/* Video */
+div:has(iframe, video):has(+ iframe[title=custom-alert-preview]) {
+  position: absolute; z-index: 1; left: calc(50% - 366px); top: 82px; width: 352px; height: 198px;
+
+  & > div { height: 100%; overflow: visible; border-radius: 0 !important; }
+  & > div > :first-child { height: 100%; background: #1b1511; overflow: hidden; }
+  & > div > :first-child :is(div, iframe, video) { width: 100% !important; height: 100% !important; aspect-ratio: auto; border-radius: 0; background: none; object-fit: contain; }
+}
+
+/* Waktu yang sudah diputar */
+[role=progressbar] { position: absolute; box-sizing: border-box; left: 400px; top: 152px; width: 330px; height: 14px; padding: 2px; background: #7a1416; border: 2px solid #f3e9d2; border-radius: 0; overflow: clip; overflow-clip-margin: content-box; }
+[role=progressbar] > div { background: #f3e9d2 !important; border-radius: 0; }

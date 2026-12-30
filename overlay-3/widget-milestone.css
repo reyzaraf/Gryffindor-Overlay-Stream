@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarante&family=EB+Garamond:ital,wght@1,500&display=swap');
+/* Milestone Saweria. Ukuran dan posisi source sama dengan bingkai-milestone.html. */
+
+html, body { margin: 0; background: transparent; }
+body { overflow: hidden; }
+#__next { font-size: 0; }
+#__next > div { position: absolute; left: 65px; top: 112px; box-sizing: border-box; width: 354px; height: 114px; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: #f3e9d2 !important; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+
+#__next h3 { margin: 0; background: none; font: italic 500 22px/1.3 'EB Garamond', Georgia, serif; text-align: left; color: #2b1a0f; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#__next h3:last-child { font: 400 22px/1.3 'Amarante', Georgia, serif; color: #6e0f12; }
+
+#__next > div > div { box-sizing: border-box; width: 100%; height: 26px; margin: 0; padding: 3px; background: none; border: 2px solid #a9812f; border-radius: 13px; }
+#__next [role=progressbar] { height: 100%; max-width: 100%; border-radius: 9px; background: #6e0f12; animation: none; }

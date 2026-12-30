@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=League+Gothic&family=Special+Elite&display=swap');
+/* Media Share Saweria. Bingkainya ikut digambar di sini, jadi hilang saat tidak ada video. */
+
+html { overflow: visible !important; }
+html, body { margin: 0; background: transparent; }
+body { overflow: hidden; }
+
+/* Bingkai: hanya ada selama media diputar. */
+body:has(.chakra-aspect-ratio, [role=progressbar])::before { content: ''; position: fixed; box-sizing: border-box; left: 32px; top: 32px; width: 776px; height: 242px; background: radial-gradient(circle at 397px 0, #0000 12px, #7a1416 12.5px) top / 100% 50% no-repeat, radial-gradient(circle at 397px 100%, #0000 12px, #7a1416 12.5px) bottom / 100% 50% no-repeat; border-radius: 6px; filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.45)); }
+body:has(.chakra-aspect-ratio, [role=progressbar])::after { content: ''; position: fixed; left: 428px; top: 46px; width: 0; height: 214px; border-left: 2px dashed #f3e9d2; }
+
+/* Semua disembunyikan dulu, lalu bagian yang dikenal ditampilkan satu per satu. */
+#__next > div { visibility: hidden; font-size: 0; }
+#__next > div, #__next > div > div, #__next div:has(.chakra-aspect-ratio) { position: static; transform: none !important; will-change: auto; }
+
+/* Video, atau gambar pada tebak gambar */
+#__next .chakra-aspect-ratio, #__next > div > :not(.chakra-stack) > div > :nth-last-child(4) { box-shadow: 0 0 0 2px #f3e9d2; position: fixed; left: 54px; top: 54px; width: 352px; height: 198px; margin: 0; padding: 0; border: 0; border-radius: 0; background: #1b1511; color: #f3e9d2; font: 400 17px/1.4 'Special Elite', 'Courier New', monospace; overflow: hidden; visibility: visible; }
+#__next .chakra-aspect-ratio::before { display: none; }
+#__next > div > :not(.chakra-stack) > div > :nth-last-child(4) > div { color: #2b1a0f; }
+/* Pemberitahuan sensor dari Saweria */
+#__next .chakra-aspect-ratio div:has(p) { background: none !important; border: 0; box-shadow: none; color: inherit !important; }
+#__next .chakra-aspect-ratio :is(h1, h2, h3, p) { font: inherit; color: inherit; text-align: center; }
+#__next .chakra-aspect-ratio span { display: none !important; }
+#__next video { object-fit: contain !important; }
+
+/* Sisa waktu */
+#__next .chakra-aspect-ratio + div, #__next > div > :not(.chakra-stack) > div > :nth-last-child(3) { position: fixed; z-index: 1; left: 454px; top: 206px; box-sizing: border-box; width: 330px; height: 14px; margin: 0; padding: 2px; background: #7a1416; border: 2px solid #f3e9d2; border-radius: 0; visibility: visible; }
+#__next [role=progressbar] { height: 100%; max-width: 100%; border-radius: 0; background: #f3e9d2; animation: none; }
+
+/* Judul, pesan, dan pengirim. */
+#__next > div > .chakra-stack > :last-child, #__next > div > :not(.chakra-stack) > div {
+  position: fixed; left: 454px; top: 54px; box-sizing: border-box; width: 330px; max-width: none; height: 198px; margin: 0; padding: 0 0 60px; border: 0; border-radius: 0; box-shadow: none; visibility: visible;
+  background: #7a1416 !important; color: #f3e9d2 !important; font: 400 16px/1.3 'Special Elite', 'Courier New', monospace !important; text-align: left;
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 8px;
+
+  &::before { content: 'Mediashare · Sedang Diputar'; font: 400 20px/1.2 'League Gothic', 'Arial Narrow', sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #d4ac55; }
+
+  /* Kalimat bawaan Saweria disembunyikan, sisa pesan, nama, dan nominal. */
+  & > :last-child { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 0; margin: 0; padding: 0; font: inherit; font-size: 0; }
+  & > :last-child > * { display: none !important; }
+  & > :last-child > p:not([style], :empty):last-child { order: -1; flex: 0 0 100%; display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; font: 400 22px/1.2 'Alfa Slab One', Georgia, serif; }
+  & > :last-child > [style]:first-child { display: block !important; max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 400 16px/1.3 'Special Elite', 'Courier New', monospace; color: #f3e9d2 !important; }
+  & > :last-child > [style]:first-child::before { content: 'dari '; }
+  & .chakra-stack > div { display: inline; }
+  & .chakra-stack > div + div { display: none; }
+  & > :last-child > p[style]:not(:first-child) { display: block !important; font: 400 16px/1.3 'Special Elite', 'Courier New', monospace; color: #f3e9d2 !important; }
+  & > :last-child > p[style]:not(:first-child)::before { content: ' · '; white-space: pre; }
+}
+
+#__next > div > .chakra-stack > :last-child > :not(:last-child), #__next > div > :not(.chakra-stack) > div > :nth-last-child(n+6) { display: none; }
+
+/* Tebak gambar: pesan satu baris, lalu petunjuk atau jawabannya */
+#__next > div > :not(.chakra-stack) > div {
+  & > :nth-last-child(5), & > :nth-last-child(2) { margin: 0; padding: 0; background: none; border: 0; }
+  & > :nth-last-child(5) { flex: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; font: 400 20px/1.3 'Alfa Slab One', Georgia, serif; }
+  & > :nth-last-child(2) { justify-content: flex-start; gap: 8px; }
+  & > :nth-last-child(2) > * { display: none; }
+  & > :nth-last-child(2) > p { display: block; font: 400 18px/1.3 'Alfa Slab One', Georgia, serif; color: #d4ac55; }
+}

@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Playfair+Display:ital,wght@0,800;1,600&family=UnifrakturMaguntia&display=swap');
+/* Media Share Saweria. Bingkainya ikut digambar di sini, jadi hilang saat tidak ada video. */
+
+html { overflow: visible !important; }
+html, body { margin: 0; background: transparent; }
+body { overflow: hidden; }
+
+/* Bingkai: hanya ada selama media diputar. */
+body:has(.chakra-aspect-ratio, [role=progressbar])::before { content: ''; position: fixed; box-sizing: border-box; left: 32px; top: 32px; width: 760px; height: 241px; background: #6e0f12; border: 2px solid #d4ac55; border-radius: 4px; box-shadow: inset 0 0 0 6px #6e0f12, inset 0 0 0 7px #d4ac55, 0 12px 32px rgba(0, 0, 0, 0.45); }
+
+/* Semua disembunyikan dulu, lalu bagian yang dikenal ditampilkan satu per satu. */
+#__next > div { visibility: hidden; font-size: 0; }
+#__next > div, #__next > div > div, #__next div:has(.chakra-aspect-ratio) { position: static; transform: none !important; will-change: auto; }
+
+/* Video, atau gambar pada tebak gambar */
+#__next .chakra-aspect-ratio, #__next > div > :not(.chakra-stack) > div > :nth-last-child(4) { box-shadow: 0 0 0 2px #d4ac55; position: fixed; left: 62px; top: 60px; width: 332px; height: 185px; margin: 0; padding: 0; border: 0; border-radius: 0; background: #120c08; color: #f2e5c3; font: 400 17px/1.4 'IM Fell English', Georgia, serif; overflow: hidden; visibility: visible; }
+#__next .chakra-aspect-ratio::before { display: none; }
+#__next > div > :not(.chakra-stack) > div > :nth-last-child(4) > div { color: #2b1a0f; }
+/* Pemberitahuan sensor dari Saweria */
+#__next .chakra-aspect-ratio div:has(p) { background: none !important; border: 0; box-shadow: none; color: inherit !important; }
+#__next .chakra-aspect-ratio :is(h1, h2, h3, p) { font: inherit; color: inherit; text-align: center; }
+#__next .chakra-aspect-ratio span { display: none !important; }
+#__next video { object-fit: contain !important; }
+
+/* Sisa waktu */
+#__next .chakra-aspect-ratio + div, #__next > div > :not(.chakra-stack) > div > :nth-last-child(3) { position: fixed; z-index: 1; left: 420px; top: 217px; box-sizing: border-box; width: 344px; height: 16px; margin: 0; padding: 2px; background: #f2e5c3; border: 1px solid #d4ac55; border-radius: 2px; visibility: visible; }
+#__next [role=progressbar] { height: 100%; max-width: 100%; border-radius: 0; background: #8f1a1a; animation: none; }
+
+/* Judul, pesan, dan pengirim. */
+#__next > div > .chakra-stack > :last-child, #__next > div > :not(.chakra-stack) > div {
+  position: fixed; left: 420px; top: 58px; box-sizing: border-box; width: 344px; max-width: none; height: 189px; margin: 0; padding: 0 0 46px; border: 0; border-radius: 0; box-shadow: none; visibility: visible;
+  background: #6e0f12 !important; color: #f2e5c3 !important; font: 400 18px/1.3 'IM Fell English', Georgia, serif !important; text-align: left;
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 8px;
+
+  &::before { content: 'Mediashare'; font: 400 32px/1 'UnifrakturMaguntia', serif; color: #d4ac55; }
+
+  /* Kalimat bawaan Saweria disembunyikan, sisa pesan, nama, dan nominal. */
+  & > :last-child { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 0; margin: 0; padding: 0; font: inherit; font-size: 0; }
+  & > :last-child > * { display: none !important; }
+  & > :last-child > p:not([style], :empty):last-child { order: -1; flex: 0 0 100%; display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; font: italic 400 21px/1.3 'IM Fell English', Georgia, serif; }
+  & > :last-child > [style]:first-child { display: block !important; max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: italic 600 18px/1.3 'Playfair Display', Georgia, serif; color: #d4ac55 !important; }
+  & > :last-child > [style]:first-child::before { content: 'dari '; font: 400 18px/1.3 'IM Fell English', Georgia, serif; color: #f2e5c3; }
+  & .chakra-stack > div { display: inline; }
+  & .chakra-stack > div + div { display: none; }
+  & > :last-child > p[style]:not(:first-child) { display: block !important; font: 800 18px/1.3 'Playfair Display', Georgia, serif; color: #f2e5c3 !important; }
+  & > :last-child > p[style]:not(:first-child)::before { content: ' · '; white-space: pre; font-weight: 400; }
+}
+
+#__next > div > .chakra-stack > :last-child > :not(:last-child), #__next > div > :not(.chakra-stack) > div > :nth-last-child(n+6) { display: none; }
+
+/* Tebak gambar: pesan satu baris, lalu petunjuk atau jawabannya */
+#__next > div > :not(.chakra-stack) > div {
+  & > :nth-last-child(5), & > :nth-last-child(2) { margin: 0; padding: 0; background: none; border: 0; }
+  & > :nth-last-child(5) { flex: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; font: italic 400 21px/1.3 'IM Fell English', Georgia, serif; }
+  & > :nth-last-child(2) { justify-content: flex-start; gap: 8px; }
+  & > :nth-last-child(2) > * { display: none; }
+  & > :nth-last-child(2) > p { display: block; font: 800 18px/1.3 'Playfair Display', Georgia, serif; color: #d4ac55; }
+}

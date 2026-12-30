@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+/* Milestone SociaBuzz, gaya dengan batang. Ukuran dan posisi source sama dengan bingkai-milestone.html.
+   !important menimpa ukuran yang dihitung ulang oleh halamannya. */
+
+html, body { margin: 0; }
+body { overflow: hidden; }
+#alert-text-wrap { position: absolute; left: 58px; top: 88px; width: 348px !important; height: 112px !important; box-sizing: border-box; padding: 0 !important; border-radius: 0 !important; background: #7a1416 !important; }
+#alert-text { height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 6px; text-shadow: none; }
+#alert-text > div:not(#progress-view), #alert-text span, #alert-text strong:not(#nominal-p) { display: contents !important; }
+
+#title-p { flex: none; font: 400 26px/1.3 'Alfa Slab One', Georgia, serif; text-align: left; color: #f3e9d2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#nominal-p { flex: none; font: 400 16px/1.25 'Alfa Slab One', Georgia, serif !important; text-align: left !important; text-wrap: balance; overflow-wrap: anywhere; color: #f3e9d2; }
+
+/* Batang. Menipis sendiri kalau nominalnya sampai dua baris. */
+#progress-view { flex: 0 0 26px; min-height: 0; display: flex; }
+#progress-view .center_progress { align-items: stretch; justify-content: flex-start; border-radius: 0; }
+#progress-view .progress { height: auto !important; margin: 0 !important; animation: none; width: 340px; padding: 0; background: radial-gradient(circle at 13px 13px, #0000 11px, #f3e9d2 11.5px 12.5px, #0000 13px) 0 0 / 34px 26px !important; border: 0 !important; border-radius: 0; }
+#progress-bar { border-radius: 0; background: radial-gradient(circle at 13px 13px, #f3e9d2 12.5px, #0000 13px) 0 0 / 34px 26px !important; }

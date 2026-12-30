@@ -1,0 +1,114 @@
+PASANG OVERLAY GRYFFINDOR
+=========================
+
+PILIH CARANYA
+-------------
+Cara 1. Impor ke OBS (paling cepat)
+        Semua source langsung ada, tinggal isi URL-nya.
+
+Cara 2. Pasang satu per satu
+        Untuk kanvas vertikal, atau kalau mau memakai beberapa
+        platform sekaligus. Kodenya tinggal klik salin.
+
+Dua-duanya dijelaskan di panduan.html, lengkap dengan tombol
+salin. Klik dua kali filenya, paling aman pakai Chrome.
+
+
+SIAPKAN
+-------
+- OBS sudah terpasang
+- Akun Saweria, SociaBuzz, atau BagiBagi (yang kamu pakai saja)
+- Internet menyala
+
+
+CARA 1: IMPOR KE OBS
+--------------------
+1. Pasang desain alert di dashboard donasi.
+   Buka panduan.html, pilih desainnya, lalu ikuti langkah 2
+   Alert. Impor tidak mengisi bagian ini.
+
+2. Cari filenya di folder impor. Namanya sesuai nomor desain dan
+   platform. Contoh: desain-3-sociabuzz.json
+
+3. Impor ke OBS.
+   - Buka menu Scene Collection > Import Scene Collection
+     (bahasa Indonesia: Koleksi Adegan > Impor Koleksi Adegan)
+   - Kalau ditanya soal mencari koleksi otomatis, pilih No
+   - Klik Add, pilih file tadi, pastikan tercentang
+   - Klik Import
+
+4. Buka lagi menu Scene Collection, klik nama koleksinya.
+   Contoh: Gryffindor Desain 3 SociaBuzz. Scene lamamu tidak
+   hilang, tinggal pilih lagi di menu ini.
+
+5. Isi URL-nya. Kolom URL sengaja dikosongkan, jadi overlay baru
+   tampil setelah diisi. Klik dua kali nama source-nya, isi URL,
+   klik OK. Kolom lain jangan diubah.
+
+   Salin dari dashboard donasi:
+   - Alert ...            URL Alert (BagiBagi: Alertbox)
+   - Top donatur ...      URL Leaderboard
+   - Milestone ...        URL Milestone
+   - Mediashare ...       URL Media Share
+     (BagiBagi tidak punya source ini)
+
+   Salin dari panduan.html, tombol "Salin alamat":
+   - Bingkai Top donatur  langkah 3 OBS
+   - Bingkai Milestone    langkah 3 OBS
+   - Chat ...             langkah 4 Chat
+
+6. Pakai satu chat saja. Nyalakan ikon mata di chat yang dipakai,
+   matikan yang satunya.
+
+7. Kirim tes dari dashboard. Alert-nya harus muncul di OBS.
+
+
+CARA 2: PASANG SATU PER SATU
+----------------------------
+Klik dua kali panduan.html, lalu ikuti nomornya:
+
+1. Desain   Pilih satu desain. Yang terpilih bertuliskan "Dipilih".
+2. Alert    Salin kode ke dashboard donasi, simpan, kirim tes.
+3. OBS      Pilih "Satu per satu", lalu klik kotak di gambar
+            mulai nomor 1.
+4. Chat     Pilih "YouTube saja" atau "YouTube + TikTok".
+
+Kerjakan satu bagian sampai tesnya muncul, baru lanjut.
+
+
+PENTING
+-------
+- Jangan pindahkan atau ganti nama folder ini setelah overlay
+  terpasang. OBS mengambil gambarnya dari sini. Kalau terlanjur,
+  buka panduan.html lagi dan salin ulang alamatnya ke OBS.
+- Jangan hapus folder overlay-1, overlay-2, overlay-3, overlay-5,
+  dan bersama.
+- Ganti desain berarti salin ulang semua kodenya.
+- URL overlay dari dashboard donasi itu rahasia. Jangan dibagikan
+  dan jangan sampai kelihatan saat live.
+- Kalau kamu export dari OBS, file .json-nya berisi URL itu juga.
+  Jangan dikirim ke orang lain.
+- Chat YouTube: ganti URL-nya setiap live baru.
+
+
+KALAU ADA MASALAH
+-----------------
+Setelah impor tidak ada yang berubah
+   Pilih nama koleksinya di menu Scene Collection.
+
+Bingkai tidak muncul
+   Alamatnya kosong atau foldernya sudah pindah. Salin ulang dari
+   panduan.html.
+
+Mikrofon tidak bersuara setelah impor
+   Pilih mikrofonnya di Settings > Audio.
+
+Alert muncul dengan desain bawaan
+   Kode alert belum ditempel di dashboard (Cara 1 nomor 1).
+
+Donasi berbunyi dua kali
+   Ada dua source dengan URL alert yang sama. Hapus salah satu.
+
+Masalah lain
+   Buka panduan.html, langkah 3 OBS, lalu klik "Ada yang tidak
+   beres?" di bagian bawah. Penjelasan lengkap ada di PANDUAN.md.

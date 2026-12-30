@@ -1,0 +1,701 @@
+{
+  "name": "Gryffindor Desain 2 BagiBagi",
+  "AuxAudioDevice1": {
+    "prev_ver": 553648131,
+    "name": "Mic/Aux",
+    "uuid": "eb5f634b-12b6-44be-81da-3ca420cbd218",
+    "id": "coreaudio_input_capture",
+    "versioned_id": "coreaudio_input_capture",
+    "settings": {
+      "device_id": "default"
+    },
+    "mixers": 255,
+    "sync": 0,
+    "flags": 0,
+    "volume": 1,
+    "balance": 0.5,
+    "enabled": true,
+    "muted": false,
+    "push-to-mute": false,
+    "push-to-mute-delay": 0,
+    "push-to-talk": false,
+    "push-to-talk-delay": 0,
+    "hotkeys": {},
+    "deinterlace_mode": 0,
+    "deinterlace_field_order": 0,
+    "monitoring_type": 0,
+    "monitoring_enabled": false,
+    "private_settings": {}
+  },
+  "groups": [],
+  "scene_order": [
+    {
+      "name": "Gryffindor Desain 2"
+    }
+  ],
+  "current_scene": "Gryffindor Desain 2",
+  "current_program_scene": "Gryffindor Desain 2",
+  "canvases": [],
+  "current_transition": "Fade",
+  "transition_duration": 300,
+  "transitions": [],
+  "saved_projectors": [],
+  "quick_transitions": [
+    {
+      "name": "Cut",
+      "duration": 300,
+      "hotkeys": [],
+      "id": 1,
+      "fade_to_black": false
+    },
+    {
+      "name": "Fade",
+      "duration": 300,
+      "hotkeys": [],
+      "id": 2,
+      "fade_to_black": false
+    },
+    {
+      "name": "Fade",
+      "duration": 300,
+      "hotkeys": [],
+      "id": 3,
+      "fade_to_black": true
+    }
+  ],
+  "preview_locked": false,
+  "scaling_enabled": false,
+  "scaling_level": 0,
+  "scaling_off_x": 0,
+  "scaling_off_y": 0,
+  "virtual-camera": {
+    "type2": 3
+  },
+  "modules": {},
+  "version": 2,
+  "sources": [
+    {
+      "prev_ver": 553648131,
+      "name": "Bingkai Milestone",
+      "uuid": "573d9a42-5945-44f0-86d0-6ba7b0078352",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 279
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Milestone BagiBagi",
+      "uuid": "2731c220-b341-4b6c-846d-356ba624588a",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 279,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,700;1,400&display=swap');\n/* Milestone BagiBagi. Ukuran dan posisi source sama dengan bingkai-milestone.html.\n   !important menimpa warna dan ukuran dari dashboard BagiBagi. */\n\nhtml, body { margin: 0; }\nbody { overflow: hidden; }\nbody > div:has(.progressContainer) { padding: 0; zoom: 1 !important; }\nbody > div > div:has(.progressContainer) { position: absolute; left: 57px; top: 102px; width: 370px; height: 104px; padding: 0; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; background: #f3ead6 !important; }\nbody > div > div > div:has(.progressContainer) { height: 100%; display: flex; flex-flow: column; justify-content: center; gap: 8px; }\n\nh2 { font: 700 26px/1.2 'Old Standard TT', Georgia, serif; letter-spacing: 1px; text-transform: uppercase; text-align: center; color: #2b1a0f !important; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }\n\ndiv:has(> .progressContainer) { margin: 0; border-radius: 0; }\n.progressContainer { box-sizing: border-box; height: 24px !important; padding: 2px; background: none !important; border: 1px solid #2b1a0f; border-radius: 0; }\n.progressBar { position: static; min-width: 0; max-width: 100%; animation: none; border-radius: 0; background: #6e0f12 !important; }\n\n/* Koin dan nominal di kiri, persen di kanan */\ndiv:has(> .progressContainer) + div { flex-flow: row-reverse nowrap; align-items: baseline; gap: 12px; white-space: nowrap; }\ndiv:has(> .progressContainer) + div .flex-col > :nth-child(n+2) { display: none; }\nh1, .flex-col > .font-bold { font: italic 400 17px/1.3 'Old Standard TT', Georgia, serif; color: #5a4a36 !important; }\n.flex-col > .font-bold { align-items: baseline; white-space: pre; }\n.flex-col > .font-bold > span { font: 700 20px/1.3 'Old Standard TT', Georgia, serif; color: #2b1a0f !important; letter-spacing: 0; }\n.flex-col > .font-bold > img { width: 20px; height: 20px; margin: 0 6px 0 0; align-self: center; }\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Bingkai Top donatur",
+      "uuid": "ba4e109f-c2bf-4ff4-849c-f9b43053a961",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 606
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Top donatur BagiBagi",
+      "uuid": "95aab25e-760d-4c8e-8147-e834e4ba516f",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 606,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@1,700&display=swap');\n/* Leaderboard BagiBagi. Ukuran dan posisi source sama dengan bingkai-top-donatur.html.\n   !important menimpa warna dan ukuran dari dashboard BagiBagi. */\n\nhtml, body { margin: 0; }\nbody { overflow: hidden; }\nbody > div:has(#leaderboard-container) { padding: 0; zoom: 1 !important; }\n#leaderboard-container { position: absolute; left: 57px; top: 190px; width: 370px; height: 310px; box-sizing: border-box; padding: 0; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; background: #f3ead6 !important; }\n\n/* Judul, tanggal, dan keterangan kosong disembunyikan: yang dipakai hanya daftarnya. */\n#leaderboard-content > :not(:last-child) { display: none; }\n#leaderboard-content, #leaderboard-content > :last-child { height: 100%; margin: 0; }\n#leaderboard-content > :last-child { display: flex; flex-direction: column; gap: 0px; font: 400 21px/1.3 'Old Standard TT', Georgia, serif; color: #2b1a0f; }\n#leaderboard-content > :last-child:empty::after { content: 'Belum ada donatur'; margin: auto; font-size: 19px; font-style: italic; color: #5a4a36; }\n\n/* Baris: nomor, nama, lalu nominal */\n#leaderboard-content > :last-child > div {\n  box-sizing: border-box; flex: none; margin: 0; height: 51px; padding: 0; border-top: 1px solid #c9b98f; border-radius: 0; gap: 12px; display: flex; justify-content: flex-start; align-items: center; counter-increment: no;\n\n  &:nth-child(n+6) { display: none; }\n  &::before { content: counter(no, upper-roman) '.'; flex: none; width: 36px; font-size: 19px; font-style: italic; color: #6e0f12; }\n  & div { display: contents; }\n  & span { font: inherit; letter-spacing: 0; color: inherit !important; }\n  & .truncate { flex: 1; min-width: 0; }\n  & .tabular-nums:not(:has(img)):first-child { display: none; }\n  & :has(> img) { flex: none; white-space: nowrap; font: 700 19px/1.3 'Old Standard TT', Georgia, serif; }\n  & img { width: 18px; height: 18px; margin: 0 5px 0 0; }\n}\n\n/* Peringkat pertama, tiga baris di tengah */\n#leaderboard-content > :last-child > div:first-child {\n  height: 106px; border: 0; flex-direction: column; justify-content: center; gap: 2px;\n\n  &::before { content: 'No. I · Dermawan Utama'; width: auto; font: 400 15px/1.3 'IM Fell English SC', Georgia, serif; letter-spacing: 3px; }\n  & .truncate { flex: none; box-sizing: border-box; max-width: 100%; padding: 0 4px; font: italic 700 32px/1.25 'Playfair Display', Georgia, serif; color: #6e0f12 !important; }\n  & :has(> img) { font-size: 22px; }\n  & + div { border-top-color: #2b1a0f; }\n}\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Chat YouTube + TikTok",
+      "uuid": "375c66e7-975b-4e04-8466-5e7b8bdcbd68",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 1048
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Chat YouTube",
+      "uuid": "4389cb4e-c362-483b-89a7-05080d03f892",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 1048,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap');\n\n/* Tempel di kolom \"Custom CSS\" browser source OBS yang membuka pop-out chat YouTube. */\nhtml, body, yt-live-chat-app, yt-live-chat-renderer, yt-live-chat-item-list-renderer, #contents, #chat, #item-list { background: transparent !important; }\nhtml, body { overflow: hidden !important; }\n\nyt-live-chat-header-renderer, #panel-pages, yt-live-chat-ticker-renderer, yt-live-chat-banner-manager,\nyt-live-chat-pinned-message-renderer, yt-live-chat-docked-message, yt-live-chat-viewer-engagement-message-renderer,\nyt-live-chat-mode-change-message-renderer, ytd-sponsorships-live-chat-gift-redemption-announcement-renderer,\nyt-live-chat-toast-renderer, yt-live-chat-participant-list-renderer, #show-more, #separator,\nyt-live-chat-text-message-renderer #author-photo, yt-live-chat-text-message-renderer #timestamp,\nyt-live-chat-text-message-renderer #menu, yt-live-chat-text-message-renderer #inline-action-button-container { display: none !important; }\n/* Pesan yang dihapus moderator */\n[is-deleted] { display: none !important; }\n\n/* Panel. Posisi \"fixed\" di bawah dihitung dari tepi panel, bukan layar. */\nyt-live-chat-renderer {\n  position: fixed !important;\n  inset: 32px;\n  width: auto !important;\n  height: auto !important;\n  box-sizing: border-box;\n  padding: 158px 24px 74px;\n  background: linear-gradient(#2b1a0f 0 3px, #0000 0 5px, #2b1a0f 0) 24px 20px / calc(100% - 48px) 6px no-repeat,\n    linear-gradient(#2b1a0f 0 1px, #0000 0 3px, #2b1a0f 0) 24px 140px / calc(100% - 48px) 6px no-repeat,\n    linear-gradient(#2b1a0f 0 1px, #0000 0 3px, #2b1a0f 0) 24px calc(100% - 56px) / calc(100% - 48px) 6px no-repeat,\n    #f3ead6 !important;\n  border: 1px solid #2b1a0f;\n  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);\n}\nyt-live-chat-renderer::before, yt-live-chat-renderer::after, #chat::before { position: fixed; left: 0; right: 0; text-align: center; }\nyt-live-chat-renderer::before { content: 'Ruang Rekreasi'; top: 68px; font: 700 28px/1.1 'Old Standard TT', Georgia, serif; letter-spacing: 1px; text-transform: uppercase; color: #2b1a0f; }\nyt-live-chat-renderer::after { content: 'Pesan diantar oleh burung hantu'; bottom: 22px; font: italic 17px/1.25 'Old Standard TT', Georgia, serif; color: #5a4a36; }\n#chat::before { content: 'Kabar dari para penonton'; top: 105px; font: italic 17px/1.25 'Old Standard TT', Georgia, serif; color: #5a4a36; }\n#item-list::before, #item-list::after { position: fixed; top: 38px; font: 15px/1.2 'IM Fell English SC', Georgia, serif; letter-spacing: 2px; color: #5a4a36; }\n#item-list::before { content: 'Obrolan Langsung'; left: 24px; }\n#item-list::after { content: 'Gryffindor'; right: 24px; }\n#item-scroller { overflow: hidden !important; }\n\n/* Pesan: \"nama — pesan\" dalam satu baris */\nyt-live-chat-text-message-renderer { padding: 12px 0 !important; border-bottom: 1px solid #c9b98f; background: transparent !important; }\n/* YouTube menyisipkan karakter tak terlihat di antara nama dan pesan; ukuran 0 mencegahnya jadi baris kosong. */\nyt-live-chat-text-message-renderer #content { display: block !important; font-size: 0 !important; line-height: 28px !important; overflow-wrap: anywhere; }\nyt-live-chat-text-message-renderer yt-live-chat-author-chip { display: inline !important; margin: 0 !important; }\nyt-live-chat-text-message-renderer #author-name { display: inline !important; padding: 0 !important; font: 19px/28px 'IM Fell English SC', Georgia, serif !important; letter-spacing: 1px; color: #6e0f12 !important; background: none !important; }\nyt-live-chat-text-message-renderer #message { display: inline !important; font: 20px/28px 'Old Standard TT', Georgia, serif !important; color: #2b1a0f !important; }\nyt-live-chat-text-message-renderer #message::before { content: ' — '; }\nyt-live-chat-text-message-renderer[author-type='moderator'] #author-name::after,\nyt-live-chat-text-message-renderer[author-type='owner'] #author-name::after { margin-left: 6px; padding: 0 6px; border: 1px solid #6e0f12; font-size: 13px; vertical-align: 2px; }\nyt-live-chat-text-message-renderer[author-type='moderator'] #author-name::after { content: 'Prefek'; }\nyt-live-chat-text-message-renderer[author-type='owner'] #author-name::after { content: 'Kepala Asrama'; }\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Alert BagiBagi",
+      "uuid": "90b23a87-fc59-4322-8644-d6f8d1b01e9e",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 900,
+        "height": 760,
+        "css": "/* Tempel di Custom CSS source alert BagiBagi di OBS. Alert biasa tidak berubah.\n   Kode dari dashboard ada di kotak terkunci, jadi video dan bar waktunya digeser ke bingkai dari sini. */\n\nbody { margin: 0; background: transparent; overflow: hidden; }\nbody > div:has(iframe[title=custom-alert-preview]) { padding-left: 0; padding-right: 0; }\n.cursor-pointer > [data-slot=alert] { display: none; }\ndiv:has(> iframe[title=custom-alert-preview]) { position: relative; }\n\n/* Video */\ndiv:has(iframe, video):has(+ iframe[title=custom-alert-preview]) {\n  position: absolute; z-index: 1; left: calc(50% - 355px); top: 81px; width: 336px; height: 189px;\n\n  & > div { height: 100%; overflow: visible; border-radius: 0 !important; }\n  & > div > :first-child { height: 100%; background: #2b1a0f; overflow: hidden; }\n  & > div > :first-child :is(div, iframe, video) { width: 100% !important; height: 100% !important; aspect-ratio: auto; border-radius: 0; background: none; object-fit: contain; }\n}\n\n/* Waktu yang sudah diputar */\n[role=progressbar] { position: absolute; box-sizing: border-box; left: 360px; top: 159px; width: 350px; height: 14px; padding: 2px; background: #f3ead6; border: 1px solid #2b1a0f; border-radius: 0; overflow: clip; overflow-clip-margin: content-box; }\n[role=progressbar] > div { background: #6e0f12 !important; border-radius: 0; }\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Gryffindor Desain 2",
+      "uuid": "8ff264a3-c310-4a8d-830b-157397c5069f",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 7,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Bingkai Milestone",
+            "source_uuid": "573d9a42-5945-44f0-86d0-6ba7b0078352",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "pos": {
+              "x": 16,
+              "y": 785
+            },
+            "pos_rel": {
+              "x": -1.7481481481481482,
+              "y": 0.4537037037037037
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Milestone BagiBagi",
+            "source_uuid": "2731c220-b341-4b6c-846d-356ba624588a",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "pos": {
+              "x": 16,
+              "y": 785
+            },
+            "pos_rel": {
+              "x": -1.7481481481481482,
+              "y": 0.4537037037037037
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Bingkai Top donatur",
+            "source_uuid": "ba4e109f-c2bf-4ff4-849c-f9b43053a961",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "pos": {
+              "x": 16,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": -1.7481481481481482,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Top donatur BagiBagi",
+            "source_uuid": "95aab25e-760d-4c8e-8147-e834e4ba516f",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 4,
+            "group_item_backup": false,
+            "pos": {
+              "x": 16,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": -1.7481481481481482,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Chat YouTube + TikTok",
+            "source_uuid": "375c66e7-975b-4e04-8466-5e7b8bdcbd68",
+            "visible": false,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 5,
+            "group_item_backup": false,
+            "pos": {
+              "x": 1420,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": 0.8518518518518519,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Chat YouTube",
+            "source_uuid": "4389cb4e-c362-483b-89a7-05080d03f892",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 6,
+            "group_item_backup": false,
+            "pos": {
+              "x": 1420,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": 0.8518518518518519,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Alert BagiBagi",
+            "source_uuid": "90b23a87-fc59-4322-8644-d6f8d1b01e9e",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 7,
+            "group_item_backup": false,
+            "pos": {
+              "x": 510,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -0.8333333333333334,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    }
+  ]
+}

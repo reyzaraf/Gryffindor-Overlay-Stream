@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarante&family=EB+Garamond:ital,wght@0,500;1,500&family=Federo&display=swap');
+
+/* Tempel di kolom "Custom CSS" browser source OBS yang membuka pop-out chat YouTube. */
+html, body, yt-live-chat-app, yt-live-chat-renderer, yt-live-chat-item-list-renderer, #contents, #chat, #item-list { background: transparent !important; }
+html, body { overflow: hidden !important; }
+
+yt-live-chat-header-renderer, #panel-pages, yt-live-chat-ticker-renderer, yt-live-chat-banner-manager,
+yt-live-chat-pinned-message-renderer, yt-live-chat-docked-message, yt-live-chat-viewer-engagement-message-renderer,
+yt-live-chat-mode-change-message-renderer, ytd-sponsorships-live-chat-gift-redemption-announcement-renderer,
+yt-live-chat-toast-renderer, yt-live-chat-participant-list-renderer, #show-more, #separator,
+yt-live-chat-text-message-renderer #author-photo, yt-live-chat-text-message-renderer #timestamp,
+yt-live-chat-text-message-renderer #menu, yt-live-chat-text-message-renderer #inline-action-button-container { display: none !important; }
+/* Pesan yang dihapus moderator */
+[is-deleted] { display: none !important; }
+
+/* Panel. Posisi "fixed" di bawah dihitung dari tepi panel, bukan layar. */
+yt-live-chat-renderer {
+  position: fixed !important;
+  inset: 32px;
+  width: auto !important;
+  height: auto !important;
+  box-sizing: border-box;
+  padding: 248px 30px 54px;
+  overflow: hidden;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='28' fill='none' stroke='%23a9812f' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M6 14C36 0 62 28 98 14M234 14C204 0 178 28 142 14'/%3E%3Cg stroke='none' fill='%23a9812f'%3E%3Cpath d='M120 3C129 10 129 18 120 25C111 18 111 10 120 3Z' fill='%236e0f12'/%3E%3Ccircle cx='103' cy='14' r='2.5'/%3E%3Ccircle cx='137' cy='14' r='2.5'/%3E%3C/g%3E%3C/svg%3E") center 214px no-repeat, #f3e9d2 !important;
+  border: 3px solid #d4ac55;
+  border-radius: 210px 210px 6px 6px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+yt-live-chat-renderer::before {
+  content: 'Ruang Rekreasi';
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 200px;
+  box-sizing: border-box;
+  padding-top: 117px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' fill='none' stroke='%23d4ac55'%3E%3Ccircle cx='38' cy='38' r='36'/%3E%3Ccircle cx='38' cy='38' r='30' stroke-width='2.5'/%3E%3Ctext x='38' y='51' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23d4ac55' stroke='none'%3EG%3C/text%3E%3C/svg%3E") center 35px no-repeat, #6e0f12;
+  border-radius: 207px 207px 0 0;
+  box-shadow: inset 0 0 0 6px #6e0f12, inset 0 0 0 7px #d4ac55;
+  text-align: center;
+  font: 400 36px/1 'Amarante', Georgia, serif;
+  color: #f3e9d2;
+}
+#item-list::before { content: 'Obrolan Langsung'; position: fixed; left: 0; right: 0; top: 159px; text-align: center; font: 16px/1.2 'Federo', 'Trebuchet MS', sans-serif; letter-spacing: 3px; text-transform: uppercase; color: #d4ac55; }
+yt-live-chat-renderer::after { content: 'Pesan diantar oleh burung hantu'; position: fixed; left: 30px; right: 30px; bottom: 0; padding: 12px 0 18px; border-top: 1px solid #a9812f; text-align: center; font: italic 500 18px/1.25 'EB Garamond', Georgia, serif; color: #5a4326; }
+#item-scroller { overflow: hidden !important; }
+
+/* Scene vertikal: atap dipendekkan supaya ruang pesan cukup. */
+@media (max-height: 700px) {
+  yt-live-chat-renderer { padding-top: 108px; background: #f3e9d2 !important; border-radius: 110px 110px 6px 6px; }
+  yt-live-chat-renderer::before { height: 100px; padding-top: 21px; background: #6e0f12; border-radius: 107px 107px 0 0; }
+  #item-list::before { top: 63px; }
+}
+
+/* Pesan */
+yt-live-chat-text-message-renderer { padding: 10px 0 !important; border-bottom: 1px solid #d9c79c; background: transparent !important; }
+/* YouTube menyisipkan karakter tak terlihat di antara nama dan pesan; ukuran 0 mencegahnya jadi baris kosong. */
+yt-live-chat-text-message-renderer #content { display: block !important; font-size: 0 !important; line-height: 0 !important; }
+yt-live-chat-text-message-renderer yt-live-chat-author-chip { display: flex !important; margin: 0 0 2px !important; }
+yt-live-chat-text-message-renderer #author-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 18px/1.35 'Federo', 'Trebuchet MS', sans-serif !important; letter-spacing: 1px; color: #6e0f12 !important; background: none !important; }
+yt-live-chat-text-message-renderer #message { display: block !important; font: 500 22px/1.25 'EB Garamond', Georgia, serif !important; color: #2b1a0f !important; overflow-wrap: anywhere; }
+yt-live-chat-text-message-renderer[author-type='moderator'] #author-name::after,
+yt-live-chat-text-message-renderer[author-type='owner'] #author-name::after { margin-left: 8px; padding: 2px 9px; border: 1px solid #6e0f12; border-radius: 999px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; }
+yt-live-chat-text-message-renderer[author-type='moderator'] #author-name::after { content: 'Prefek'; }
+yt-live-chat-text-message-renderer[author-type='owner'] #author-name::after { content: 'Kepala Asrama'; }

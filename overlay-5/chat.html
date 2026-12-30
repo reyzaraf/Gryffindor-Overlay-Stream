@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Live chat YouTube + TikTok · Overlay 5</title>
+<link rel="stylesheet" href="bingkai.css">
+<style>
+  body { box-sizing: border-box; height: 100vh; overflow: hidden; }
+  .bingkai { height: 100%; background: none; flex-direction: column; justify-content: flex-end; align-items: flex-end; gap: 10px; }
+  h2.kecil { flex-shrink: 0; padding: 8px 16px 6px; background: #7a1416; border-radius: 3px; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4); font-size: 22px; letter-spacing: 3px; color: #f3e9d2; }
+  /* Jarak 20px di kiri, kanan, dan bawah memberi ruang untuk bayangan pesan. */
+  #daftar { box-sizing: border-box; width: calc(100% + 40px); min-height: 0; margin: 0 -20px -20px; padding: 0 20px 20px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-end; gap: 10px; }
+  .baris { flex-shrink: 0; overflow: hidden; max-width: 100%; box-sizing: border-box; padding: 9px 16px 7px; background: #f3e9d2; color: #2b1a0f; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4); display: flex; flex-direction: column; gap: 2px; animation: tiba 0.3s ease-out both; }
+  .pengirim { display: flex; align-items: center; gap: 8px; font-family: 'League Gothic', 'Arial Narrow', sans-serif; font-size: 21px; line-height: 1.15; letter-spacing: 1.5px; color: #7a1416; }
+  .nama { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lencana, .asal { flex-shrink: 0; font-size: 15px; text-transform: uppercase; }
+  .lencana { padding: 1px 7px 0; border: 1px solid #7a1416; }
+  .lencana.donatur { background: #7a1416; color: #f3e9d2; }
+  .asal { margin-left: auto; padding-left: 8px; color: #6b5030; }
+  .teks { font-size: 18px; line-height: 1.35; overflow-wrap: anywhere; }
+  .teks img { height: 1.3em; vertical-align: -0.25em; }
+  .teks .gambar { display: block; height: auto; max-width: 100%; max-height: 120px; margin-top: 4px; }
+  @keyframes tiba { from { opacity: 0; transform: translateY(12px); } }
+  @media (prefers-reduced-motion: reduce) { .baris { animation: none; } }
+</style>
+</head>
+<body>
+<section class="bingkai" aria-label="Live chat">
+  <h2 class="kecil">Telegram · Obrolan Langsung</h2>
+  <div id="daftar" data-utuh></div>
+</section>
+<script src="../bersama/chat.js"></script>
+</body>
+</html>

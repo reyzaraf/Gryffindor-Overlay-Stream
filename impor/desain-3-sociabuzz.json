@@ -1,0 +1,786 @@
+{
+  "name": "Gryffindor Desain 3 SociaBuzz",
+  "AuxAudioDevice1": {
+    "prev_ver": 553648131,
+    "name": "Mic/Aux",
+    "uuid": "e2b7e597-2f66-42f0-890c-4ebc087242c4",
+    "id": "coreaudio_input_capture",
+    "versioned_id": "coreaudio_input_capture",
+    "settings": {
+      "device_id": "default"
+    },
+    "mixers": 255,
+    "sync": 0,
+    "flags": 0,
+    "volume": 1,
+    "balance": 0.5,
+    "enabled": true,
+    "muted": false,
+    "push-to-mute": false,
+    "push-to-mute-delay": 0,
+    "push-to-talk": false,
+    "push-to-talk-delay": 0,
+    "hotkeys": {},
+    "deinterlace_mode": 0,
+    "deinterlace_field_order": 0,
+    "monitoring_type": 0,
+    "monitoring_enabled": false,
+    "private_settings": {}
+  },
+  "groups": [],
+  "scene_order": [
+    {
+      "name": "Gryffindor Desain 3"
+    }
+  ],
+  "current_scene": "Gryffindor Desain 3",
+  "current_program_scene": "Gryffindor Desain 3",
+  "canvases": [],
+  "current_transition": "Fade",
+  "transition_duration": 300,
+  "transitions": [],
+  "saved_projectors": [],
+  "quick_transitions": [
+    {
+      "name": "Cut",
+      "duration": 300,
+      "hotkeys": [],
+      "id": 1,
+      "fade_to_black": false
+    },
+    {
+      "name": "Fade",
+      "duration": 300,
+      "hotkeys": [],
+      "id": 2,
+      "fade_to_black": false
+    },
+    {
+      "name": "Fade",
+      "duration": 300,
+      "hotkeys": [],
+      "id": 3,
+      "fade_to_black": true
+    }
+  ],
+  "preview_locked": false,
+  "scaling_enabled": false,
+  "scaling_level": 0,
+  "scaling_off_x": 0,
+  "scaling_off_y": 0,
+  "virtual-camera": {
+    "type2": 3
+  },
+  "modules": {},
+  "version": 2,
+  "sources": [
+    {
+      "prev_ver": 553648131,
+      "name": "Bingkai Milestone",
+      "uuid": "76bbf0dc-fabf-4cd0-8f6c-8500a06412e2",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 283
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Milestone SociaBuzz",
+      "uuid": "39574bb6-940b-414c-84d7-d8253d924d84",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 283,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=Amarante&family=EB+Garamond:ital,wght@1,500&display=swap');\n/* Milestone SociaBuzz, gaya dengan batang. Ukuran dan posisi source sama dengan bingkai-milestone.html.\n   !important menimpa ukuran yang dihitung ulang oleh halamannya. */\n\nhtml, body { margin: 0; }\nbody { overflow: hidden; }\n#alert-text-wrap { position: absolute; left: 65px; top: 112px; width: 354px !important; height: 114px !important; box-sizing: border-box; padding: 0 !important; border-radius: 0 !important; background: #f3e9d2 !important; }\n#alert-text { height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 8px; text-shadow: none; }\n#alert-text > div:not(#progress-view), #alert-text span, #alert-text strong:not(#nominal-p) { display: contents !important; }\n\n#title-p { flex: none; font: italic 500 22px/1.3 'EB Garamond', Georgia, serif; text-align: left; color: #2b1a0f; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }\n#nominal-p { flex: none; font: 400 20px/1.2 'Amarante', Georgia, serif !important; text-align: left !important; text-wrap: balance; overflow-wrap: anywhere; color: #6e0f12; }\n\n/* Batang. Menipis sendiri kalau nominalnya sampai dua baris. */\n#progress-view { flex: 0 1 26px; min-height: 0; display: flex; }\n#progress-view .center_progress { align-items: stretch; justify-content: flex-start; border-radius: 0; }\n#progress-view .progress { height: auto !important; margin: 0 !important; animation: none; padding: 3px; background: none !important; border: 2px solid #a9812f !important; border-radius: 13px; }\n#progress-bar { border-radius: 9px; background: #6e0f12 !important; }\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Bingkai Top donatur",
+      "uuid": "902661dc-94f0-41f7-8304-b46f4d3b954f",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 666
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Top donatur SociaBuzz",
+      "uuid": "caa7f22c-bf89-440a-8fa6-b81369f543b8",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 666,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=Amarante&family=EB+Garamond:ital,wght@0,500;0,700;1,500&display=swap');\n/* Leaderboard SociaBuzz. Ukuran dan posisi source sama dengan bingkai-top-donatur.html. */\n\nhtml, body { margin: 0; }\nbody { overflow: hidden; }\n#notif { position: absolute; left: 65px; top: 283px; width: 354px; height: 294px; box-sizing: border-box; background: #f3e9d2; display: flex; flex-direction: column; gap: 0px; }\n\n/* Kartu dan tabelnya dilebur, karena warna dan jaraknya dikunci SociaBuzz. Yang dipakai hanya baris donaturnya. */\n#notif:has(td) :is(.card, .bg2, table, tbody, td) { display: contents; }\n#notif .card > :not(.bg2), #notif .bg2 > :not(table), #notif:not(:has(td)) > * { display: none; }\n#notif .custom-font { font-family: inherit !important; }\n#notif:not(:has(td))::after { content: 'Belum ada donatur'; margin: auto; font: 500 22px/1.3 'EB Garamond', Georgia, serif; font-size: 21px; font-style: italic; color: #5a4326; }\n\n/* Baris: nomor, nama, lalu nominal */\n#notif tr {\n  box-sizing: border-box; flex: none; height: 20%; padding: 0; border-top: 1px solid #d9c79c; border-radius: 0; gap: 12px; display: flex; justify-content: flex-start; align-items: center; text-align: left; font: 500 22px/1.3 'EB Garamond', Georgia, serif; color: #2b1a0f; counter-increment: no;\n\n  &:nth-child(n+6) { display: none; }\n  &::before { content: counter(no, upper-roman); box-sizing: border-box; flex: none; width: 40px; height: 40px; border: 1.5px solid #a9812f; border-radius: 50%; text-align: center; font: 400 22px/37px 'Amarante', Georgia, serif; color: #6e0f12; }\n  & strong { font: inherit; color: inherit; white-space: nowrap; }\n  & .text-limit { display: block; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }\n  & .text-limit-r { flex: none; font: 400 22px/1.3 'Amarante', Georgia, serif; }\n}\n\n/* Peringkat pertama */\n#notif tr:first-child {\n  border: 0; font-weight: 700; font-size: 23px;\n\n  &::before { background: #6e0f12; border-color: #6e0f12; color: #d4ac55; }\n  & .text-limit-r { font-size: 24px; color: #6e0f12; }\n}\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Chat YouTube + TikTok",
+      "uuid": "315fb619-a066-40d7-8e6e-ee77af2252dc",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 1048
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Chat YouTube",
+      "uuid": "3a5ef939-a413-4db9-8297-ea1015b91a58",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 484,
+        "height": 1048,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=Amarante&family=EB+Garamond:ital,wght@0,500;1,500&family=Federo&display=swap');\n\n/* Tempel di kolom \"Custom CSS\" browser source OBS yang membuka pop-out chat YouTube. */\nhtml, body, yt-live-chat-app, yt-live-chat-renderer, yt-live-chat-item-list-renderer, #contents, #chat, #item-list { background: transparent !important; }\nhtml, body { overflow: hidden !important; }\n\nyt-live-chat-header-renderer, #panel-pages, yt-live-chat-ticker-renderer, yt-live-chat-banner-manager,\nyt-live-chat-pinned-message-renderer, yt-live-chat-docked-message, yt-live-chat-viewer-engagement-message-renderer,\nyt-live-chat-mode-change-message-renderer, ytd-sponsorships-live-chat-gift-redemption-announcement-renderer,\nyt-live-chat-toast-renderer, yt-live-chat-participant-list-renderer, #show-more, #separator,\nyt-live-chat-text-message-renderer #author-photo, yt-live-chat-text-message-renderer #timestamp,\nyt-live-chat-text-message-renderer #menu, yt-live-chat-text-message-renderer #inline-action-button-container { display: none !important; }\n/* Pesan yang dihapus moderator */\n[is-deleted] { display: none !important; }\n\n/* Panel. Posisi \"fixed\" di bawah dihitung dari tepi panel, bukan layar. */\nyt-live-chat-renderer {\n  position: fixed !important;\n  inset: 32px;\n  width: auto !important;\n  height: auto !important;\n  box-sizing: border-box;\n  padding: 248px 30px 54px;\n  overflow: hidden;\n  background: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='28' fill='none' stroke='%23a9812f' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M6 14C36 0 62 28 98 14M234 14C204 0 178 28 142 14'/%3E%3Cg stroke='none' fill='%23a9812f'%3E%3Cpath d='M120 3C129 10 129 18 120 25C111 18 111 10 120 3Z' fill='%236e0f12'/%3E%3Ccircle cx='103' cy='14' r='2.5'/%3E%3Ccircle cx='137' cy='14' r='2.5'/%3E%3C/g%3E%3C/svg%3E\") center 214px no-repeat, #f3e9d2 !important;\n  border: 3px solid #d4ac55;\n  border-radius: 210px 210px 6px 6px;\n  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);\n}\nyt-live-chat-renderer::before {\n  content: 'Ruang Rekreasi';\n  position: fixed;\n  left: 0;\n  right: 0;\n  top: 0;\n  height: 200px;\n  box-sizing: border-box;\n  padding-top: 117px;\n  background: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' fill='none' stroke='%23d4ac55'%3E%3Ccircle cx='38' cy='38' r='36'/%3E%3Ccircle cx='38' cy='38' r='30' stroke-width='2.5'/%3E%3Ctext x='38' y='51' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23d4ac55' stroke='none'%3EG%3C/text%3E%3C/svg%3E\") center 35px no-repeat, #6e0f12;\n  border-radius: 207px 207px 0 0;\n  box-shadow: inset 0 0 0 6px #6e0f12, inset 0 0 0 7px #d4ac55;\n  text-align: center;\n  font: 400 36px/1 'Amarante', Georgia, serif;\n  color: #f3e9d2;\n}\n#item-list::before { content: 'Obrolan Langsung'; position: fixed; left: 0; right: 0; top: 159px; text-align: center; font: 16px/1.2 'Federo', 'Trebuchet MS', sans-serif; letter-spacing: 3px; text-transform: uppercase; color: #d4ac55; }\nyt-live-chat-renderer::after { content: 'Pesan diantar oleh burung hantu'; position: fixed; left: 30px; right: 30px; bottom: 0; padding: 12px 0 18px; border-top: 1px solid #a9812f; text-align: center; font: italic 500 18px/1.25 'EB Garamond', Georgia, serif; color: #5a4326; }\n#item-scroller { overflow: hidden !important; }\n\n/* Scene vertikal: atap dipendekkan supaya ruang pesan cukup. */\n@media (max-height: 700px) {\n  yt-live-chat-renderer { padding-top: 108px; background: #f3e9d2 !important; border-radius: 110px 110px 6px 6px; }\n  yt-live-chat-renderer::before { height: 100px; padding-top: 21px; background: #6e0f12; border-radius: 107px 107px 0 0; }\n  #item-list::before { top: 63px; }\n}\n\n/* Pesan */\nyt-live-chat-text-message-renderer { padding: 10px 0 !important; border-bottom: 1px solid #d9c79c; background: transparent !important; }\n/* YouTube menyisipkan karakter tak terlihat di antara nama dan pesan; ukuran 0 mencegahnya jadi baris kosong. */\nyt-live-chat-text-message-renderer #content { display: block !important; font-size: 0 !important; line-height: 0 !important; }\nyt-live-chat-text-message-renderer yt-live-chat-author-chip { display: flex !important; margin: 0 0 2px !important; }\nyt-live-chat-text-message-renderer #author-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 18px/1.35 'Federo', 'Trebuchet MS', sans-serif !important; letter-spacing: 1px; color: #6e0f12 !important; background: none !important; }\nyt-live-chat-text-message-renderer #message { display: block !important; font: 500 22px/1.25 'EB Garamond', Georgia, serif !important; color: #2b1a0f !important; overflow-wrap: anywhere; }\nyt-live-chat-text-message-renderer[author-type='moderator'] #author-name::after,\nyt-live-chat-text-message-renderer[author-type='owner'] #author-name::after { margin-left: 8px; padding: 2px 9px; border: 1px solid #6e0f12; border-radius: 999px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; }\nyt-live-chat-text-message-renderer[author-type='moderator'] #author-name::after { content: 'Prefek'; }\nyt-live-chat-text-message-renderer[author-type='owner'] #author-name::after { content: 'Kepala Asrama'; }\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Mediashare SociaBuzz",
+      "uuid": "544925de-ab17-4ccc-8601-03336fd47881",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 864,
+        "height": 303,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=Amarante&family=EB+Garamond:ital,wght@0,500;1,500&display=swap');\n/* Media Share SociaBuzz. Bingkainya ikut digambar di sini, jadi hilang saat tidak ada video.\n   !important menimpa ukuran yang dihitung ulang oleh halamannya. */\n\nhtml, body { margin: 0; }\nbody { overflow: hidden; }\n#ms_container { padding: 0; }\n\n/* Bingkai: hanya ada selama media diputar. */\n#ms_container::before { content: ''; position: absolute; box-sizing: border-box; left: 32px; top: 32px; width: 800px; height: 239px; background: #f3e9d2; border: 3px solid #d4ac55; border-radius: 6px 130px 130px 6px; box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55); }\n\n/* Video YouTube, atau video TikTok dan Instagram */\n#youtube, #tiktok { box-shadow: 0 0 0 6px #6e0f12, 0 0 0 7px #d4ac55; position: absolute; left: 57px; top: 57px; width: 336px !important; height: 189px !important; background: #1b1511; margin: 0 !important; border-radius: 0 !important; }\n#tiktok video { display: block; width: 100%; height: 100% !important; object-fit: contain; }\n\n/* Waktu yang sudah diputar */\n#loadingbar { position: absolute; z-index: 1; margin: 0; left: 421px; top: 212px; width: 344px !important; height: 20px !important; padding: 3px; background: #f3e9d2; border: 2px solid #a9812f; border-radius: 10px !important; }\n#loadingbar svg { display: block; border-radius: 6px !important; }\n#loadingbar path { stroke: none; }\n#loadingbar path + path { stroke: #6e0f12; }\n\n/* Judul, pesan, dan pengirim. */\n#ms_container .text-container { position: absolute; left: 421px; top: 57px; width: 344px; height: 189px; padding: 0 0 48px; background: #f3e9d2 !important; max-width: none !important; margin: 0; border-radius: 0 !important; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; }\n#ms_container .text-container::before { content: 'Mediashare'; font: 400 32px/1 'Amarante', Georgia, serif; color: #2b1a0f; order: -2; }\n#ms_container p { margin: 0; padding: 0; text-align: left; text-shadow: none; }\n#ms_container .message { order: -1; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; font: italic 500 21px/1.3 'EB Garamond', Georgia, serif; color: #2b1a0f; }\n#ms_container .message:empty { display: none; }\n\n/* \"IDR30,000 dari Nama\": nama yang kepanjangan dipotong */\n#ms_container .title { display: flex; align-items: baseline; gap: 5px; white-space: nowrap; font: 500 19px/1.3 'EB Garamond', Georgia, serif; color: #2b1a0f; }\n#ms_container .title :not(.dari) { overflow: hidden; text-overflow: ellipsis; }\n#nominal { flex: none; max-width: 60%; font: 400 19px/1.3 'Amarante', Georgia, serif; }\n#sender { min-width: 0; font: 400 19px/1.3 'Amarante', Georgia, serif; color: #6e0f12; }\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Alert SociaBuzz",
+      "uuid": "877742a6-996d-41b5-8176-7550d2bae156",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "",
+        "width": 900,
+        "height": 760,
+        "css": "@import url('https://fonts.googleapis.com/css2?family=Amarante&family=EB+Garamond:ital,wght@0,500;1,500&family=Federo&display=swap');\n\n.alert {\n  position: relative;\n  width: 800px;\n  margin: 48px auto;\n  padding: 22px 44px 22px 22px;\n  background: #f3e9d2;\n  border: 3px solid #d4ac55;\n  border-radius: 140px 6px 6px 140px;\n  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  text-align: left;\n  font-family: 'EB Garamond', serif;\n  font-size: 24px;\n  font-weight: 500;\n  line-height: 30px;\n  color: #2b1a0f;\n  animation: masuk 0.6s ease-out both;\n}\n.alert, .alert * { box-sizing: border-box; }\n.alert .poin {\n  width: 196px;\n  height: 196px;\n  padding: 44px 0 0;\n  border-radius: 50%;\n  background: #6e0f12;\n  box-shadow: inset 0 0 0 6px #6e0f12, inset 0 0 0 7px #d4ac55, inset 0 0 0 15px #6e0f12, inset 0 0 0 16px #d4ac55;\n  text-align: center;\n}\n.alert .angka { display: block; font-family: 'Amarante', serif; font-size: 72px; font-weight: 400; line-height: 72px; white-space: nowrap; color: #d4ac55; }\n.alert .label { display: block; padding: 0 34px; font-family: 'Federo', sans-serif; font-size: 13px; letter-spacing: 2px; line-height: 17px; text-transform: uppercase; color: #f3e9d2; }\n\n.alert .teks { width: 502px; }\n.alert .teks > * { margin: 0 0 6px; }\n.alert .kabar { font-family: 'Federo', sans-serif; font-size: 16px; letter-spacing: 3px; line-height: 20px; text-transform: uppercase; color: #6e0f12; }\n.alert .judul { font-family: 'Amarante', serif; font-size: 64px; font-weight: 400; line-height: 64px; }\n.alert .donasi { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }\n.alert .nama { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: 'Amarante', serif; font-size: 36px; line-height: 44px; color: #6e0f12; }\n.alert .nominal { font-family: 'Amarante', serif; font-size: 32px; line-height: 40px; white-space: nowrap; }\n.alert .media { display: block; max-width: 100%; max-height: 130px; border: 1px solid #a9812f; border-radius: 4px; }\n.alert .pesan { font-style: italic; display: block; max-height: 101px; overflow: hidden; margin: 0; padding: 10px 0 0; border-top: 1px solid #a9812f; overflow-wrap: anywhere; }\n\n@keyframes masuk { from { opacity: 0; transform: translateY(-40px) scale(0.96); } }\n\n.alert .media[src=''] { display: none; }\n.alert .pesan { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }\n.alert .pesan:empty { display: none; }\nblockquote.pesan::before { content: '\\201C'; }\nblockquote.pesan::after { content: '\\201D'; }\n"
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "Gryffindor Desain 3",
+      "uuid": "d16da43e-babb-42a0-8460-bcb75a42b3b4",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 8,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Bingkai Milestone",
+            "source_uuid": "76bbf0dc-fabf-4cd0-8f6c-8500a06412e2",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "pos": {
+              "x": 1420,
+              "y": 781
+            },
+            "pos_rel": {
+              "x": 0.8518518518518519,
+              "y": 0.4462962962962963
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Milestone SociaBuzz",
+            "source_uuid": "39574bb6-940b-414c-84d7-d8253d924d84",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "pos": {
+              "x": 1420,
+              "y": 781
+            },
+            "pos_rel": {
+              "x": 0.8518518518518519,
+              "y": 0.4462962962962963
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Bingkai Top donatur",
+            "source_uuid": "902661dc-94f0-41f7-8304-b46f4d3b954f",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "pos": {
+              "x": 1420,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": 0.8518518518518519,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Top donatur SociaBuzz",
+            "source_uuid": "caa7f22c-bf89-440a-8fa6-b81369f543b8",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 4,
+            "group_item_backup": false,
+            "pos": {
+              "x": 1420,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": 0.8518518518518519,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Chat YouTube + TikTok",
+            "source_uuid": "315fb619-a066-40d7-8e6e-ee77af2252dc",
+            "visible": false,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 5,
+            "group_item_backup": false,
+            "pos": {
+              "x": 16,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": -1.7481481481481482,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Chat YouTube",
+            "source_uuid": "3a5ef939-a413-4db9-8297-ea1015b91a58",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 6,
+            "group_item_backup": false,
+            "pos": {
+              "x": 16,
+              "y": 16
+            },
+            "pos_rel": {
+              "x": -1.7481481481481482,
+              "y": -0.9703703703703703
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Mediashare SociaBuzz",
+            "source_uuid": "544925de-ab17-4ccc-8601-03336fd47881",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 7,
+            "group_item_backup": false,
+            "pos": {
+              "x": 528,
+              "y": 761
+            },
+            "pos_rel": {
+              "x": -0.8,
+              "y": 0.40925925925925927
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Alert SociaBuzz",
+            "source_uuid": "877742a6-996d-41b5-8176-7550d2bae156",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 8,
+            "group_item_backup": false,
+            "pos": {
+              "x": 510,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -0.8333333333333334,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    }
+  ]
+}

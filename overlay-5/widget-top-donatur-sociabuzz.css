@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Special+Elite&display=swap');
+/* Leaderboard SociaBuzz. Ukuran dan posisi source sama dengan bingkai-top-donatur.html. */
+
+html, body { margin: 0; }
+body { overflow: hidden; }
+#notif { position: absolute; left: 60px; top: 158px; width: 364px; height: 238px; box-sizing: border-box; background: #7a1416; display: flex; flex-direction: column; gap: 7px; }
+
+/* Kartu dan tabelnya dilebur, karena warna dan jaraknya dikunci SociaBuzz. Yang dipakai hanya baris donaturnya. */
+#notif:has(td) :is(.card, .bg2, table, tbody, td) { display: contents; }
+#notif .card > :not(.bg2), #notif .bg2 > :not(table), #notif:not(:has(td)) > * { display: none; }
+#notif .custom-font { font-family: inherit !important; }
+#notif:not(:has(td))::after { content: 'Belum ada donatur'; margin: auto; font: 400 18px/1.3 'Special Elite', 'Courier New', monospace; color: #f3e9d2; }
+
+/* Baris: nomor, nama, lalu nominal */
+#notif tr {
+  box-sizing: border-box; flex: none; height: 42px; padding: 0 8px; border-radius: 0; gap: 8px; display: flex; justify-content: flex-start; align-items: center; text-align: left; font: 400 18px/1.3 'Special Elite', 'Courier New', monospace; color: #f3e9d2; counter-increment: no;
+
+  &:nth-child(n+6) { display: none; }
+  &::before { content: counter(no, upper-roman); flex: none; width: 30px; font: 400 20px/1.3 'Alfa Slab One', Georgia, serif; color: #d4ac55; }
+  & strong { font: inherit; color: inherit; white-space: nowrap; }
+  & .text-limit { display: block; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  & .text-limit-r { flex: none; order: 2; }
+}
+
+/* Titik-titik di antara nama dan nominal */
+#notif tr .text-limit { flex: 0 1 auto; }
+#notif tr::after { content: ''; order: 1; flex: 1 0 12px; margin-top: 10px; border-top: 2px dotted; opacity: 0.6; }
+
+/* Peringkat pertama */
+#notif tr:first-child { background: #f3e9d2; color: #7a1416; }
+#notif tr:first-child::before { color: #7a1416; }

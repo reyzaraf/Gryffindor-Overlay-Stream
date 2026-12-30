@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Live chat YouTube + TikTok · Overlay 3</title>
+<link rel="stylesheet" href="bingkai.css">
+<style>
+  body { box-sizing: border-box; height: 100vh; overflow: hidden; }
+  .bingkai { width: 100%; height: 100%; }
+  #daftar { flex: 1; min-height: 0; overflow: hidden; padding: 0 30px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .baris { flex-shrink: 0; overflow: hidden; padding: 10px 0; border-bottom: 1px solid #d9c79c; display: flex; flex-direction: column; gap: 2px; animation: tiba 0.3s ease-out both; }
+  .baris:last-child { border-bottom: 0; }
+  .pengirim { display: flex; align-items: center; gap: 8px; font-family: 'Federo', 'Trebuchet MS', sans-serif; font-size: 18px; line-height: 1.2; letter-spacing: 1px; color: #6e0f12; }
+  .nama { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lencana, .asal { flex-shrink: 0; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; }
+  .lencana { padding: 2px 9px; border: 1px solid #6e0f12; border-radius: 999px; }
+  .lencana.donatur { background: #6e0f12; color: #f3e9d2; }
+  .asal { margin-left: auto; color: #5a4326; }
+  .teks { font-size: 22px; line-height: 1.25; overflow-wrap: anywhere; }
+  .teks img { height: 1.3em; vertical-align: -0.25em; }
+  .teks .gambar { display: block; height: auto; max-width: 100%; max-height: 120px; margin-top: 4px; }
+  /* Scene vertikal: atap dipendekkan supaya ruang pesan cukup. */
+  @media (max-height: 700px) {
+    .lengkung { border-radius: 110px 110px 6px 6px; }
+    .lengkung .kepala { height: 100px; padding-bottom: 18px; border-radius: 107px 107px 0 0; }
+    .kepala svg, .hiasan { display: none; }
+  }
+  @keyframes tiba { from { opacity: 0; transform: translateY(12px); } }
+  @media (prefers-reduced-motion: reduce) { .baris { animation: none; } }
+</style>
+</head>
+<body>
+<section class="bingkai lengkung" aria-label="Live chat">
+  <div class="kepala"><svg aria-hidden="true" width="76" height="76" viewBox="0 0 76 76" fill="none" stroke="#d4ac55"><circle cx="38" cy="38" r="36"/><circle cx="38" cy="38" r="30" stroke-width="2.5"/><text x="38" y="52" text-anchor="middle" font-family="Amarante, Georgia, serif" font-size="40" fill="#d4ac55" stroke="none">G</text></svg><h2>Ruang Rekreasi</h2><p class="kecil">Obrolan Langsung</p></div>
+  <div class="hiasan"></div>
+  <div id="daftar"></div>
+  <p class="kaki">Pesan diantar oleh burung hantu</p>
+</section>
+<script src="../bersama/chat.js"></script>
+</body>
+</html>

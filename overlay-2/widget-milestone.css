@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@700&display=swap');
+/* Milestone Saweria. Ukuran dan posisi source sama dengan bingkai-milestone.html. */
+
+html, body { margin: 0; background: transparent; }
+body { overflow: hidden; }
+#__next { font-size: 0; }
+#__next > div { position: absolute; left: 57px; top: 102px; box-sizing: border-box; width: 370px; height: 104px; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: #f3ead6 !important; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+
+#__next h3 { margin: 0; background: none; font: 700 26px/1.2 'Old Standard TT', Georgia, serif; letter-spacing: 1px; text-transform: uppercase; text-align: center; color: #2b1a0f; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#__next h3:last-child { font-size: 20px; line-height: 1.3; letter-spacing: 0; text-transform: none; text-align: left; }
+
+#__next > div > div { box-sizing: border-box; width: 100%; height: 24px; margin: 0; padding: 2px; background: none; border: 1px solid #2b1a0f; border-radius: 0; }
+#__next [role=progressbar] { height: 100%; max-width: 100%; border-radius: 0; background: #6e0f12; animation: none; }

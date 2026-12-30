@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=League+Gothic&family=Special+Elite&display=swap');
+/* Media Share SociaBuzz. Bingkainya ikut digambar di sini, jadi hilang saat tidak ada video.
+   !important menimpa ukuran yang dihitung ulang oleh halamannya. */
+
+html, body { margin: 0; }
+body { overflow: hidden; }
+#ms_container { padding: 0; }
+
+/* Bingkai: hanya ada selama media diputar. */
+#ms_container::before { content: ''; position: absolute; box-sizing: border-box; left: 32px; top: 32px; width: 776px; height: 242px; background: radial-gradient(circle at 397px 0, #0000 12px, #7a1416 12.5px) top / 100% 50% no-repeat, radial-gradient(circle at 397px 100%, #0000 12px, #7a1416 12.5px) bottom / 100% 50% no-repeat; border-radius: 6px; filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.45)); }
+#ms_container::after { content: ''; position: absolute; left: 428px; top: 46px; width: 0; height: 214px; border-left: 2px dashed #f3e9d2; }
+
+/* Video YouTube, atau video TikTok dan Instagram */
+#youtube, #tiktok { box-shadow: 0 0 0 2px #f3e9d2; position: absolute; left: 54px; top: 54px; width: 352px !important; height: 198px !important; background: #1b1511; margin: 0 !important; border-radius: 0 !important; }
+#tiktok video { display: block; width: 100%; height: 100% !important; object-fit: contain; }
+
+/* Waktu yang sudah diputar */
+#loadingbar { position: absolute; z-index: 1; margin: 0; left: 454px; top: 206px; width: 330px !important; height: 14px !important; padding: 2px; background: #7a1416; border: 2px solid #f3e9d2; border-radius: 0 !important; }
+#loadingbar svg { display: block; border-radius: 0 !important; }
+#loadingbar path { stroke: none; }
+#loadingbar path + path { stroke: #f3e9d2; }
+
+/* Judul, pesan, dan pengirim. */
+#ms_container .text-container { position: absolute; left: 454px; top: 54px; width: 330px; height: 198px; padding: 0 0 60px; background: #7a1416 !important; max-width: none !important; margin: 0; border-radius: 0 !important; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; }
+#ms_container .text-container::before { content: 'Mediashare · Sedang Diputar'; font: 400 20px/1.2 'League Gothic', 'Arial Narrow', sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #d4ac55; order: -2; }
+#ms_container p { margin: 0; padding: 0; text-align: left; text-shadow: none; }
+#ms_container .message { order: -1; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; font: 400 22px/1.2 'Alfa Slab One', Georgia, serif; color: #f3e9d2; }
+#ms_container .message:empty { display: none; }
+
+/* "IDR30,000 dari Nama": nama yang kepanjangan dipotong */
+#ms_container .title { display: flex; align-items: baseline; gap: 5px; white-space: nowrap; font: 400 16px/1.3 'Special Elite', 'Courier New', monospace; color: #f3e9d2; }
+#ms_container .title :not(.dari) { overflow: hidden; text-overflow: ellipsis; }
+#nominal { flex: none; max-width: 60%; font: inherit; }
+#sender { min-width: 0; font: inherit; color: #d4ac55; }

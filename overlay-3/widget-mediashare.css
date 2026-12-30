@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarante&family=EB+Garamond:ital,wght@0,500;1,500&display=swap');
+/* Media Share Saweria. Bingkainya ikut digambar di sini, jadi hilang saat tidak ada video. */
+
+html { overflow: visible !important; }
+html, body { margin: 0; background: transparent; }
+body { overflow: hidden; }
+
+/* Bingkai: hanya ada selama media diputar. */
+body:has(.chakra-aspect-ratio, [role=progressbar])::before { content: ''; position: fixed; box-sizing: border-box; left: 32px; top: 32px; width: 800px; height: 239px; background: #f3e9d2; border: 3px solid #d4ac55; border-radius: 6px 130px 130px 6px; box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55); }
+
+/* Semua disembunyikan dulu, lalu bagian yang dikenal ditampilkan satu per satu. */
+#__next > div { visibility: hidden; font-size: 0; }
+#__next > div, #__next > div > div, #__next div:has(.chakra-aspect-ratio) { position: static; transform: none !important; will-change: auto; }
+
+/* Video, atau gambar pada tebak gambar */
+#__next .chakra-aspect-ratio, #__next > div > :not(.chakra-stack) > div > :nth-last-child(4) { box-shadow: 0 0 0 6px #6e0f12, 0 0 0 7px #d4ac55; position: fixed; left: 57px; top: 57px; width: 336px; height: 189px; margin: 0; padding: 0; border: 0; border-radius: 0; background: #1b1511; color: #f3e9d2; font: 400 17px/1.4 'EB Garamond', Georgia, serif; overflow: hidden; visibility: visible; }
+#__next .chakra-aspect-ratio::before { display: none; }
+#__next > div > :not(.chakra-stack) > div > :nth-last-child(4) > div { color: #2b1a0f; }
+/* Pemberitahuan sensor dari Saweria */
+#__next .chakra-aspect-ratio div:has(p) { background: none !important; border: 0; box-shadow: none; color: inherit !important; }
+#__next .chakra-aspect-ratio :is(h1, h2, h3, p) { font: inherit; color: inherit; text-align: center; }
+#__next .chakra-aspect-ratio span { display: none !important; }
+#__next video { object-fit: contain !important; }
+
+/* Sisa waktu */
+#__next .chakra-aspect-ratio + div, #__next > div > :not(.chakra-stack) > div > :nth-last-child(3) { position: fixed; z-index: 1; left: 421px; top: 212px; box-sizing: border-box; width: 344px; height: 20px; margin: 0; padding: 3px; background: #f3e9d2; border: 2px solid #a9812f; border-radius: 10px; visibility: visible; }
+#__next [role=progressbar] { height: 100%; max-width: 100%; border-radius: 6px; background: #6e0f12; animation: none; }
+
+/* Judul, pesan, dan pengirim. */
+#__next > div > .chakra-stack > :last-child, #__next > div > :not(.chakra-stack) > div {
+  position: fixed; left: 421px; top: 57px; box-sizing: border-box; width: 344px; max-width: none; height: 189px; margin: 0; padding: 0 0 48px; border: 0; border-radius: 0; box-shadow: none; visibility: visible;
+  background: #f3e9d2 !important; color: #2b1a0f !important; font: 500 19px/1.3 'EB Garamond', Georgia, serif !important; text-align: left;
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 8px;
+
+  &::before { content: 'Mediashare'; font: 400 32px/1 'Amarante', Georgia, serif; }
+
+  /* Kalimat bawaan Saweria disembunyikan, sisa pesan, nama, dan nominal. */
+  & > :last-child { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 0; margin: 0; padding: 0; font: inherit; font-size: 0; }
+  & > :last-child > * { display: none !important; }
+  & > :last-child > p:not([style], :empty):last-child { order: -1; flex: 0 0 100%; display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; font: italic 500 21px/1.3 'EB Garamond', Georgia, serif; }
+  & > :last-child > [style]:first-child { display: block !important; max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 400 19px/1.3 'Amarante', Georgia, serif; color: #6e0f12 !important; }
+  & > :last-child > [style]:first-child::before { content: 'dari '; font: 500 19px/1.3 'EB Garamond', Georgia, serif; color: #2b1a0f; }
+  & .chakra-stack > div { display: inline; }
+  & .chakra-stack > div + div { display: none; }
+  & > :last-child > p[style]:not(:first-child) { display: block !important; font: 500 19px/1.3 'EB Garamond', Georgia, serif; color: #2b1a0f !important; }
+  & > :last-child > p[style]:not(:first-child)::before { content: ' · '; white-space: pre; }
+}
+
+#__next > div > .chakra-stack > :last-child > :not(:last-child), #__next > div > :not(.chakra-stack) > div > :nth-last-child(n+6) { display: none; }
+
+/* Tebak gambar: pesan satu baris, lalu petunjuk atau jawabannya */
+#__next > div > :not(.chakra-stack) > div {
+  & > :nth-last-child(5), & > :nth-last-child(2) { margin: 0; padding: 0; background: none; border: 0; }
+  & > :nth-last-child(5) { flex: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; font: italic 500 21px/1.3 'EB Garamond', Georgia, serif; }
+  & > :nth-last-child(2) { justify-content: flex-start; gap: 8px; }
+  & > :nth-last-child(2) > * { display: none; }
+  & > :nth-last-child(2) > p { display: block; font: 400 19px/1.3 'Amarante', Georgia, serif; color: #6e0f12; }
+}

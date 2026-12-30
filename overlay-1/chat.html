@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Live chat YouTube + TikTok · Overlay 1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;family=IM+Fell+English+SC&amp;family=Playfair+Display:ital,wght@0,600;0,800;1,600&amp;family=UnifrakturMaguntia&amp;display=swap">
+<style>
+  html, body { margin: 0; background: transparent; }
+  body { padding: 32px; font-family: 'IM Fell English', Georgia, serif; color: #f2e5c3; }
+  h2, p { margin: 0; }
+  h2 { font: 400 32px/1 'UnifrakturMaguntia', serif; color: #d4ac55; }
+  .bingkai { box-sizing: border-box; background: #6e0f12; border: 2px solid #d4ac55; border-radius: 4px; box-shadow: inset 0 0 0 6px #6e0f12, inset 0 0 0 7px #d4ac55, 0 12px 32px rgba(0, 0, 0, 0.45); display: flex; }
+  .isi { box-sizing: border-box; background: #f2e5c3; border: 1px solid #b8914a; border-radius: 2px; }
+  .kecil { font-family: 'IM Fell English SC', Georgia, serif; font-size: 17px; letter-spacing: 2px; }
+  .kepala { display: flex; align-items: center; gap: 14px; }
+  .kepala div { display: flex; flex-direction: column; gap: 4px; }
+  .garis { position: relative; flex-shrink: 0; height: 14px; background: linear-gradient(90deg, #d4ac55 calc(50% - 17px), transparent 0 calc(50% + 17px), #d4ac55 0) center / 100% 1px no-repeat; }
+  .garis::after { content: ''; position: absolute; left: calc(50% - 7px); width: 14px; height: 14px; background: #d4ac55; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+  .kaki { text-align: center; font-style: italic; }
+  body { box-sizing: border-box; height: 100vh; overflow: hidden; }
+  .bingkai { height: 100%; padding: 28px 24px 24px; flex-direction: column; gap: 16px; }
+  .isi { flex: 1; min-height: 0; padding: 14px 22px; border-radius: 0; box-shadow: inset 0 0 0 5px #f2e5c3, inset 0 0 0 6px #b8914a; color: #2b1a0f; }
+  #daftar { height: 100%; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; }
+  .baris { flex-shrink: 0; overflow: hidden; padding: 12px 0; border-bottom: 1px dotted #a8834a; animation: tiba 0.3s ease-out both; }
+  .baris:last-child { border-bottom: 0; padding-bottom: 4px; }
+  .pengirim { display: flex; align-items: center; gap: 8px; font-family: 'IM Fell English SC', Georgia, serif; font-size: 19px; letter-spacing: 1px; color: #7a1416; }
+  .nama { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lencana, .asal { flex-shrink: 0; font-size: 13px; }
+  .lencana { padding: 1px 8px; border: 1px solid #7a1416; border-radius: 2px; }
+  .lencana.donatur { background: #7a1416; color: #f2e5c3; }
+  .asal { margin-left: auto; color: #6b5030; }
+  .teks { font-size: 21px; line-height: 1.3; overflow-wrap: anywhere; }
+  .teks img { height: 1.3em; vertical-align: -0.25em; }
+  .teks .gambar { display: block; height: auto; max-width: 100%; max-height: 120px; margin-top: 4px; }
+  .kaki { font-size: 17px; }
+  iframe { display: none; }
+  @keyframes tiba { from { opacity: 0; transform: translateY(12px); } }
+  @media (prefers-reduced-motion: reduce) { .baris { animation: none; } }
+</style>
+</head>
+<body>
+<section class="bingkai" aria-label="Live chat">
+  <div class="kepala">
+    <svg aria-hidden="true" width="48" height="56" viewBox="0 0 48 56"><path d="M24 2 L45 8 V26 C45 40 35 49 24 54 C13 49 3 40 3 26 V8 Z" fill="#8f1a1a" stroke="#d4ac55" stroke-width="2.5"/><path d="M24 8 L39 12 V26 C39 36 32 43 24 47 C16 43 9 36 9 26 V12 Z" fill="none" stroke="#d4ac55"/><text x="24" y="36" text-anchor="middle" font-family="UnifrakturMaguntia, serif" font-size="24" fill="#d4ac55">G</text></svg>
+    <div><h2>Ruang Rekreasi</h2><p class="kecil">Obrolan Langsung</p></div>
+  </div>
+  <div class="garis"></div>
+  <div class="isi"><div id="daftar"></div></div>
+  <p class="kaki">Pesan diantar oleh burung hantu</p>
+</section>
+<script src="../bersama/chat.js"></script>
+</body>
+</html>
